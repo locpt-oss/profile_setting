@@ -168,6 +168,44 @@ ssnbs.org##div.as-hide-popup-chat
 ssnbs.org##div.mobile-odds-container
 ssnbs.org##footer
 
+savethislife.com##div.row-front-page
+savethislife.com##section.highlights_box
+savethislife.com##section.xltv-news_box
+savethislife.com##section.box_content_home
+savethislife.com##a.btn-company
+savethislife.com##a.xlz-btn-8xbet.xlz-ads-item
+savethislife.com##div.topnav-btn
+savethislife.com##div.title_box
+savethislife.com##a.odds-comp-logo
+savethislife.com##a[href*="15.235.211.177"]
+savethislife.com##div.menu-top-nha-cai
+savethislife.com##a.btn-8xbet
+savethislife.com##div.team-live
+savethislife.com##div.teambox__odds
+savethislife.com##div.match-detail__offer
+savethislife.com##div.as-hide-popup-chat
+savethislife.com##div.mobile-odds-container
+savethislife.com##footer
+
+xoilaczdb.tv##div.row-front-page
+xoilaczdb.tv##section.highlights_box
+xoilaczdb.tv##section.xltv-news_box
+xoilaczdb.tv##section.box_content_home
+xoilaczdb.tv##a.btn-company
+xoilaczdb.tv##a.xlz-btn-8xbet.xlz-ads-item
+xoilaczdb.tv##div.topnav-btn
+xoilaczdb.tv##div.title_box
+xoilaczdb.tv##a.odds-comp-logo
+xoilaczdb.tv##a[href*="15.235.211.177"]
+xoilaczdb.tv##div.menu-top-nha-cai
+xoilaczdb.tv##a.btn-8xbet
+xoilaczdb.tv##div.team-live
+xoilaczdb.tv##div.teambox__odds
+xoilaczdb.tv##div.match-detail__offer
+xoilaczdb.tv##div.as-hide-popup-chat
+xoilaczdb.tv##div.mobile-odds-container
+xoilaczdb.tv##footer
+
 phe69.*###adsweb-top-banners
 phe69.*##h1.widget-title 
 phe69.*##p.archive-description
@@ -233,3 +271,7 @@ xnhau.*##div.block-comments.custom-video-comments
 xnhau.*##div.info-content
 xnhau.*##div.most-searched
 xnhau.*##div.box.search-cloud
+xnhau.*##div.spot div.fxMidWrap
+xnhau.*##div.spot div.ad-container
+xnhau.*##div.spot div.video-ad-wrap
+xnhau.*##div.spot a[aria-label="Quảng cáo"]
