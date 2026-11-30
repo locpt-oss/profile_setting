@@ -272,4 +272,5 @@ xnhau.*##div.info-content
 xnhau.*##div.most-searched
 xnhau.*##div.box.search-cloud
 xnhau.*##div.sponsor
-xnhau.*/##div.spot
+xnhau.*/video/##div.spot div.fxMidWrap
+xnhau.*/video/##div.spot div.ad-container
