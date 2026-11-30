@@ -272,5 +272,7 @@ xnhau.*##div.info-content
 xnhau.*##div.most-searched
 xnhau.*##div.box.search-cloud
 xnhau.*##div.sponsor
-xnhau.*/video/##div.spot div.fxMidWrap
-xnhau.*/video/##div.spot div.ad-container
+xnhau.*##div.spot div.fxMidWrap
+xnhau.*##div.spot div.ad-container
+xnhau.*##div.spot div.video-ad-wrap
+xnhau.*##div.spot a[aria-label="Quảng cáo"]
