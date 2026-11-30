@@ -264,7 +264,7 @@ xnhau.*##div.report-violate
 xnhau.*##div.box.tags-cloud
 xnhau.*##p.text
 xnhau.*##div.xnp-adline.xnp-adline-on
-xnhau.*##div.sponsor
+
 xnhau.*##div.del-video-support
 xnhau.*##div.xnyt-actions.xnyt-moved
 xnhau.*##div.block-comments.custom-video-comments
@@ -272,6 +272,7 @@ xnhau.*##div.info-content
 xnhau.*##div.most-searched
 xnhau.*##div.box.search-cloud
 xnhau.*/##div.spot
+xnhau.*/##div.sponsor
 xnhau.*/video/##div.spot div.fxMidWrap
 xnhau.*/video/##div.spot div.ad-container
 xnhau.*/video/##div.spot div.video-ad-wrap
