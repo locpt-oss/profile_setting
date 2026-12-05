@@ -97,6 +97,22 @@ xoilac.domainkqt.cc##div.odds-button2:style(display: none !important; visibility
 xoilac.domainkqt.cc##div.banner-bottom-11:style(display: none !important; visibility: hidden !important; pointer-events: none !important;)
 xoilacxdh.*##footer
 
+xoilac86xs.cc##div.top-bar
+xoilac86xs.cc##div.menu-top-nc
+xoilac86xs.cc##section.highlights_box
+xoilac86xs.cc##section.xltv-news_box
+xoilac86xs.cc##section.section__desc.as-hide-popup-chat
+xoilac86xs.cc##a.odds-comp-logo
+xoilac86xs.cc##a[href*="15.235.211.177"]
+xoilac86xs.cc##div.menu-top-nha-cai
+xoilac86xs.cc##a.btn-8xbet
+xoilac86xs.cc##div.team-live
+xoilac86xs.cc##div.teambox__odds-container
+xoilac86xs.cc##div.marquee-container
+xoilac86xs.cc##div.mobile-odds-container
+xoilac86xs.cc##div.row.as-hide-popup-chat
+xoilac86xs.cc##footer
+
 xoilac86xc.cc##div.top-bar
 xoilac86xc.cc##div.menu-top-nc
 xoilac86xc.cc##section.highlights_box
@@ -211,6 +227,25 @@ xoilaczdb.tv##div.match-detail__offer
 xoilaczdb.tv##div.as-hide-popup-chat
 xoilaczdb.tv##div.mobile-odds-container
 xoilaczdb.tv##footer
+
+xoilaczsz.cc##div.row-front-page
+xoilaczsz.cc##section.highlights_box
+xoilaczsz.cc##section.xltv-news_box
+xoilaczsz.cc##section.box_content_home
+xoilaczsz.cc##a.btn-company
+xoilaczsz.cc##a.xlz-btn-8xbet.xlz-ads-item
+xoilaczsz.cc##div.topnav-btn
+xoilaczsz.cc##div.title_box
+xoilaczsz.cc##a.odds-comp-logo
+xoilaczsz.cc##a[href*="15.235.211.177"]
+xoilaczsz.cc##div.menu-top-nha-cai
+xoilaczsz.cc##a.btn-8xbet
+xoilaczsz.cc##div.team-live
+xoilaczsz.cc##div.teambox__odds
+xoilaczsz.cc##div.match-detail__offer
+xoilaczsz.cc##div.as-hide-popup-chat
+xoilaczsz.cc##div.mobile-odds-container
+xoilaczsz.cc##footer
 
 phe69.*###adsweb-top-banners
 phe69.*##h1.widget-title 
