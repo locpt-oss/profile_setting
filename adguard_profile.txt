@@ -1,3 +1,6 @@
+tierra.vn###popup_lich_hen_timeout
+tierra.vn##div.popup_footer_discount
+
 youtube.com##yt-chip-cloud-renderer
 
 fireant.vn##nav[role="tablist"] > button[role="tab"]:has-text(/^Cộng đồng$/)
