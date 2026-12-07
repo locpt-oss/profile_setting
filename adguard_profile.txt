@@ -1,3 +1,21 @@
+tuoitre.vn##div[data-atc="atc-nonstar"]
+tuoitre.vn##div.section__r-tto-star-register
+tuoitre.vn###box-rate-parent-homepage
+tuoitre.vn###product-list-plugin
+tuoitre.vn###boxHomeThamDo
+
+kenh14.vn##div.kenh14-footer-wrapper
+
+24h.com.vn##footer
+
+dantri.com.vn##footer
+
+baomoi.com##footer
+
+vietnamnet.vn##footer
+
+thanhnien.vn##footer
+
 tierra.vn###popup_lich_hen_timeout
 tierra.vn##div.popup_footer_discount
 
@@ -286,7 +304,7 @@ xoilacztz.cc##div.mobile-odds-container
 xoilacztz.cc##footer
 
 phe69.*###adsweb-top-banners
-phe69.*##h1.widget-title 
+phe69.*##h1.widget-title
 phe69.*##p.archive-description
 phe69.*##div.adsweb-popup-overlay
 phe69.*##footer
