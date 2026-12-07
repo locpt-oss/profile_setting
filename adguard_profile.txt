@@ -118,6 +118,22 @@ xoilac.domainkqt.cc##div.odds-button2:style(display: none !important; visibility
 xoilac.domainkqt.cc##div.banner-bottom-11:style(display: none !important; visibility: hidden !important; pointer-events: none !important;)
 xoilacxdh.*##footer
 
+xoilac86xo.cc##div.top-bar
+xoilac86xo.cc##div.menu-top-nc
+xoilac86xo.cc##section.highlights_box
+xoilac86xo.cc##section.xltv-news_box
+xoilac86xo.cc##section.section__desc.as-hide-popup-chat
+xoilac86xo.cc##a.odds-comp-logo
+xoilac86xo.cc##a[href*="15.235.211.177"]
+xoilac86xo.cc##div.menu-top-nha-cai
+xoilac86xo.cc##a.btn-8xbet
+xoilac86xo.cc##div.team-live
+xoilac86xo.cc##div.teambox__odds-container
+xoilac86xo.cc##div.marquee-container
+xoilac86xo.cc##div.mobile-odds-container
+xoilac86xo.cc##div.row.as-hide-popup-chat
+xoilac86xo.cc##footer
+
 xoilac86xt.cc##div.top-bar
 xoilac86xt.cc##div.menu-top-nc
 xoilac86xt.cc##section.highlights_box
@@ -302,6 +318,25 @@ xoilacztz.cc##div.match-detail__offer
 xoilacztz.cc##div.as-hide-popup-chat
 xoilacztz.cc##div.mobile-odds-container
 xoilacztz.cc##footer
+
+coachcal.com##div.row-front-page
+coachcal.com##section.highlights_box
+coachcal.com##section.xltv-news_box
+coachcal.com##section.box_content_home
+coachcal.com##a.btn-company
+coachcal.com##a.xlz-btn-8xbet.xlz-ads-item
+coachcal.com##div.topnav-btn
+coachcal.com##div.title_box
+coachcal.com##a.odds-comp-logo
+coachcal.com##a[href*="15.235.211.177"]
+coachcal.com##div.menu-top-nha-cai
+coachcal.com##a.btn-8xbet
+coachcal.com##div.team-live
+coachcal.com##div.teambox__odds
+coachcal.com##div.match-detail__offer
+coachcal.com##div.as-hide-popup-chat
+coachcal.com##div.mobile-odds-container
+coachcal.com##footer
 
 phe69.*###adsweb-top-banners
 phe69.*##h1.widget-title
