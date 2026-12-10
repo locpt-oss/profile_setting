@@ -118,6 +118,22 @@ xoilac.domainkqt.cc##div.odds-button2:style(display: none !important; visibility
 xoilac.domainkqt.cc##div.banner-bottom-11:style(display: none !important; visibility: hidden !important; pointer-events: none !important;)
 xoilacxdh.*##footer
 
+xoilac86xh.co##div.top-bar
+xoilac86xh.co##div.menu-top-nc
+xoilac86xh.co##section.highlights_box
+xoilac86xh.co##section.xltv-news_box
+xoilac86xh.co##section.section__desc.as-hide-popup-chat
+xoilac86xh.co##a.odds-comp-logo
+xoilac86xh.co##a[href*="15.235.211.177"]
+xoilac86xh.co##div.menu-top-nha-cai
+xoilac86xh.co##a.btn-8xbet
+xoilac86xh.co##div.team-live
+xoilac86xh.co##div.teambox__odds-container
+xoilac86xh.co##div.marquee-container
+xoilac86xh.co##div.mobile-odds-container
+xoilac86xh.co##div.row.as-hide-popup-chat
+xoilac86xh.co##footer
+
 xoilac86xf.co##div.top-bar
 xoilac86xf.co##div.menu-top-nc
 xoilac86xf.co##section.highlights_box
@@ -372,6 +388,25 @@ waterandhealth.org##div.match-detail__offer
 waterandhealth.org##div.as-hide-popup-chat
 waterandhealth.org##div.mobile-odds-container
 waterandhealth.org##footer
+
+xoilaczzs.mobi##div.row-front-page
+xoilaczzs.mobi##section.highlights_box
+xoilaczzs.mobi##section.xltv-news_box
+xoilaczzs.mobi##section.box_content_home
+xoilaczzs.mobi##a.btn-company
+xoilaczzs.mobi##a.xlz-btn-8xbet.xlz-ads-item
+xoilaczzs.mobi##div.topnav-btn
+xoilaczzs.mobi##div.title_box
+xoilaczzs.mobi##a.odds-comp-logo
+xoilaczzs.mobi##a[href*="15.235.211.177"]
+xoilaczzs.mobi##div.menu-top-nha-cai
+xoilaczzs.mobi##a.btn-8xbet
+xoilaczzs.mobi##div.team-live
+xoilaczzs.mobi##div.teambox__odds
+xoilaczzs.mobi##div.match-detail__offer
+xoilaczzs.mobi##div.as-hide-popup-chat
+xoilaczzs.mobi##div.mobile-odds-container
+xoilaczzs.mobi##footer
 
 phe69.*###adsweb-top-banners
 phe69.*##h1.widget-title
