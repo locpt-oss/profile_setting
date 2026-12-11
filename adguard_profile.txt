@@ -441,6 +441,9 @@ javhdz.*##div.movie-ads-underplay
 javhdz.*##footer
 
 javhd.*##div.banner-preload
+javhd.*###vbAdCatfish
+javhd.*###vbAdPreload
+javhd.*###vbAdPopunder
 javhd.*###comment-box
 javhd.*##div.right-box-tag
 javhd.*##div.right-box-ads
