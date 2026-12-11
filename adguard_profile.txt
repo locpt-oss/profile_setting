@@ -424,6 +424,25 @@ xoilaczzs.mobi##div.as-hide-popup-chat
 xoilaczzs.mobi##div.mobile-odds-container
 xoilaczzs.mobi##footer
 
+xoilaczkz.co##div.row-front-page
+xoilaczkz.co##section.highlights_box
+xoilaczkz.co##section.xltv-news_box
+xoilaczkz.co##section.box_content_home
+xoilaczkz.co##a.btn-company
+xoilaczkz.co##a.xlz-btn-8xbet.xlz-ads-item
+xoilaczkz.co##div.topnav-btn
+xoilaczkz.co##div.title_box
+xoilaczkz.co##a.odds-comp-logo
+xoilaczkz.co##a[href*="15.235.211.177"]
+xoilaczkz.co##div.menu-top-nha-cai
+xoilaczkz.co##a.btn-8xbet
+xoilaczkz.co##div.team-live
+xoilaczkz.co##div.teambox__odds
+xoilaczkz.co##div.match-detail__offer
+xoilaczkz.co##div.as-hide-popup-chat
+xoilaczkz.co##div.mobile-odds-container
+xoilaczkz.co##footer
+
 phe69.*###adsweb-top-banners
 phe69.*##h1.widget-title
 phe69.*##p.archive-description
