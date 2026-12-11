@@ -118,6 +118,22 @@ xoilac.domainkqt.cc##div.odds-button2:style(display: none !important; visibility
 xoilac.domainkqt.cc##div.banner-bottom-11:style(display: none !important; visibility: hidden !important; pointer-events: none !important;)
 xoilacxdh.*##footer
 
+xoilac86xk.co##div.top-bar
+xoilac86xk.co##div.menu-top-nc
+xoilac86xk.co##section.highlights_box
+xoilac86xk.co##section.xltv-news_box
+xoilac86xk.co##section.section__desc.as-hide-popup-chat
+xoilac86xk.co##a.odds-comp-logo
+xoilac86xk.co##a[href*="15.235.211.177"]
+xoilac86xk.co##div.menu-top-nha-cai
+xoilac86xk.co##a.btn-8xbet
+xoilac86xk.co##div.team-live
+xoilac86xk.co##div.teambox__odds-container
+xoilac86xk.co##div.marquee-container
+xoilac86xk.co##div.mobile-odds-container
+xoilac86xk.co##div.row.as-hide-popup-chat
+xoilac86xk.co##footer
+
 xoilac86xh.co##div.top-bar
 xoilac86xh.co##div.menu-top-nc
 xoilac86xh.co##section.highlights_box
