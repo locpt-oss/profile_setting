@@ -118,6 +118,22 @@ xoilac.domainkqt.cc##div.odds-button2:style(display: none !important; visibility
 xoilac.domainkqt.cc##div.banner-bottom-11:style(display: none !important; visibility: hidden !important; pointer-events: none !important;)
 xoilacxdh.*##footer
 
+ontheos.com##div.top-bar
+ontheos.com##div.menu-top-nc
+ontheos.com##section.highlights_box
+ontheos.com##section.xltv-news_box
+ontheos.com##section.section__desc.as-hide-popup-chat
+ontheos.com##a.odds-comp-logo
+ontheos.com##a[href*="15.235.211.177"]
+ontheos.com##div.menu-top-nha-cai
+ontheos.com##a.btn-8xbet
+ontheos.com##div.team-live
+ontheos.com##div.teambox__odds-container
+ontheos.com##div.marquee-container
+ontheos.com##div.mobile-odds-container
+ontheos.com##div.row.as-hide-popup-chat
+ontheos.com##footer
+
 xoilac86xk.co##div.top-bar
 xoilac86xk.co##div.menu-top-nc
 xoilac86xk.co##section.highlights_box
