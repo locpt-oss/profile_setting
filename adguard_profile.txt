@@ -118,6 +118,22 @@ xoilac.domainkqt.cc##div.odds-button2:style(display: none !important; visibility
 xoilac.domainkqt.cc##div.banner-bottom-11:style(display: none !important; visibility: hidden !important; pointer-events: none !important;)
 xoilacxdh.*##footer
 
+digitalinfranetwork.com##div.top-bar
+digitalinfranetwork.com##div.menu-top-nc
+digitalinfranetwork.com##section.highlights_box
+digitalinfranetwork.com##section.xltv-news_box
+digitalinfranetwork.com##section.section__desc.as-hide-popup-chat
+digitalinfranetwork.com##a.odds-comp-logo
+digitalinfranetwork.com##a[href*="15.235.211.177"]
+digitalinfranetwork.com##div.menu-top-nha-cai
+digitalinfranetwork.com##a.btn-8xbet
+digitalinfranetwork.com##div.team-live
+digitalinfranetwork.com##div.teambox__odds-container
+digitalinfranetwork.com##div.marquee-container
+digitalinfranetwork.com##div.mobile-odds-container
+digitalinfranetwork.com##div.row.as-hide-popup-chat
+digitalinfranetwork.com##footer
+
 ontheos.com##div.top-bar
 ontheos.com##div.menu-top-nc
 ontheos.com##section.highlights_box
@@ -477,6 +493,25 @@ xoilaczlz.co##div.match-detail__offer
 xoilaczlz.co##div.as-hide-popup-chat
 xoilaczlz.co##div.mobile-odds-container
 xoilaczlz.co##footer
+
+xoilaczmz.co##div.row-front-page
+xoilaczmz.co##section.highlights_box
+xoilaczmz.co##section.xltv-news_box
+xoilaczmz.co##section.box_content_home
+xoilaczmz.co##a.btn-company
+xoilaczmz.co##a.xlz-btn-8xbet.xlz-ads-item
+xoilaczmz.co##div.topnav-btn
+xoilaczmz.co##div.title_box
+xoilaczmz.co##a.odds-comp-logo
+xoilaczmz.co##a[href*="15.235.211.177"]
+xoilaczmz.co##div.menu-top-nha-cai
+xoilaczmz.co##a.btn-8xbet
+xoilaczmz.co##div.team-live
+xoilaczmz.co##div.teambox__odds
+xoilaczmz.co##div.match-detail__offer
+xoilaczmz.co##div.as-hide-popup-chat
+xoilaczmz.co##div.mobile-odds-container
+xoilaczmz.co##footer
 
 phe69.*###adsweb-top-banners
 phe69.*##h1.widget-title
