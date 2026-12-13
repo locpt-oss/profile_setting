@@ -118,6 +118,22 @@ xoilac.domainkqt.cc##div.odds-button2:style(display: none !important; visibility
 xoilac.domainkqt.cc##div.banner-bottom-11:style(display: none !important; visibility: hidden !important; pointer-events: none !important;)
 xoilacxdh.*##footer
 
+lgworld.com##div.top-bar
+lgworld.com##div.menu-top-nc
+lgworld.com##section.highlights_box
+lgworld.com##section.xltv-news_box
+lgworld.com##section.section__desc.as-hide-popup-chat
+lgworld.com##a.odds-comp-logo
+lgworld.com##a[href*="15.235.211.177"]
+lgworld.com##div.menu-top-nha-cai
+lgworld.com##a.btn-8xbet
+lgworld.com##div.team-live
+lgworld.com##div.teambox__odds-container
+lgworld.com##div.marquee-container
+lgworld.com##div.mobile-odds-container
+lgworld.com##div.row.as-hide-popup-chat
+lgworld.com##footer
+
 digitalinfranetwork.com##div.top-bar
 digitalinfranetwork.com##div.menu-top-nc
 digitalinfranetwork.com##section.highlights_box
