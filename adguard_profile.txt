@@ -69,6 +69,13 @@ chophim.*##a[href*="adready.vip"]
 chophim.*##a[target="_blank"][style*="position: fixed"]
 chophim.*##a[target="_blank"][style*="position: absolute"][style*="z-index"]
 ||chophim.*^$script,third-party
+! === PC (AdGuard Desktop/Extension - hỗ trợ chophim.*) ===
+chophim.*#%#//scriptlet('prevent-addEventListener', 'click', 'chophim:popunder-last-shown')
+chophim.*##div[data-cl-spot]
+! === iOS Safari / Hyperweb (cần domain cụ thể) ===
+chophim.skin##div[data-cl-spot]
+||chophim.skin/ads/webp/
+||tinyurl.com/2wrb84c7^$domain=chophim.skin
 
 tv.chophim-cdn.fun##div.fixed.inset-0.z-\[90\].flex.items-center.justify-center.bg-black\/65.p-4
 tv.chophim-cdn.fun##div.fixed.inset-x-0.bottom-0.z-\[80\].flex.justify-center
@@ -547,6 +554,8 @@ javhdz.*##div.afs_ads.ad-placement
 javhdz.*##footer
 ||qfhbdinu.com^
 ||www.qfhbdinu.com^
+||llvpn.com^
+||espiglebumpy.com^
 */lsha.css$domain=javhdz.to
 
 javhd.*##div.banner-preload
