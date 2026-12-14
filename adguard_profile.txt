@@ -125,6 +125,22 @@ xoilac.domainkqt.cc##div.odds-button2:style(display: none !important; visibility
 xoilac.domainkqt.cc##div.banner-bottom-11:style(display: none !important; visibility: hidden !important; pointer-events: none !important;)
 xoilacxdh.*##footer
 
+xoilac-tructiepbongda.ca##div.top-bar
+xoilac-tructiepbongda.ca##div.menu-top-nc
+xoilac-tructiepbongda.ca##section.highlights_box
+xoilac-tructiepbongda.ca##section.xltv-news_box
+xoilac-tructiepbongda.ca##section.section__desc.as-hide-popup-chat
+xoilac-tructiepbongda.ca##a.odds-comp-logo
+xoilac-tructiepbongda.ca##a[href*="15.235.211.177"]
+xoilac-tructiepbongda.ca##div.menu-top-nha-cai
+xoilac-tructiepbongda.ca##a.btn-8xbet
+xoilac-tructiepbongda.ca##div.team-live
+xoilac-tructiepbongda.ca##div.teambox__odds-container
+xoilac-tructiepbongda.ca##div.marquee-container
+xoilac-tructiepbongda.ca##div.mobile-odds-container
+xoilac-tructiepbongda.ca##div.row.as-hide-popup-chat
+xoilac-tructiepbongda.ca##footer
+
 xoilacxdb.tv##div.top-bar
 xoilacxdb.tv##div.menu-top-nc
 xoilacxdb.tv##section.highlights_box
@@ -570,6 +586,25 @@ xoilaczdd.tv##div.match-detail__offer
 xoilaczdd.tv##div.as-hide-popup-chat
 xoilaczdd.tv##div.mobile-odds-container
 xoilaczdd.tv##footer
+
+xoilac-tructiepbongda.co##div.row-front-page
+xoilac-tructiepbongda.co##section.highlights_box
+xoilac-tructiepbongda.co##section.xltv-news_box
+xoilac-tructiepbongda.co##section.box_content_home
+xoilac-tructiepbongda.co##a.btn-company
+xoilac-tructiepbongda.co##a.xlz-btn-8xbet.xlz-ads-item
+xoilac-tructiepbongda.cov##div.topnav-btn
+xoilac-tructiepbongda.co##div.title_box
+xoilac-tructiepbongda.co##a.odds-comp-logo
+xoilac-tructiepbongda.co##a[href*="15.235.211.177"]
+xoilac-tructiepbongda.co##div.menu-top-nha-cai
+xoilac-tructiepbongda.co##a.btn-8xbet
+xoilac-tructiepbongda.co##div.team-live
+xoilac-tructiepbongda.co##div.teambox__odds
+xoilac-tructiepbongda.co##div.match-detail__offer
+xoilac-tructiepbongda.co##div.as-hide-popup-chat
+xoilac-tructiepbongda.co##div.mobile-odds-container
+xoilac-tructiepbongda.co##footer
 
 phe69.*###adsweb-top-banners
 phe69.*##h1.widget-title
