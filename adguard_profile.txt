@@ -125,6 +125,22 @@ xoilac.domainkqt.cc##div.odds-button2:style(display: none !important; visibility
 xoilac.domainkqt.cc##div.banner-bottom-11:style(display: none !important; visibility: hidden !important; pointer-events: none !important;)
 xoilacxdh.*##footer
 
+xoilacxdb.tv##div.top-bar
+xoilacxdb.tv##div.menu-top-nc
+xoilacxdb.tv##section.highlights_box
+xoilacxdb.tv##section.xltv-news_box
+xoilacxdb.tv##section.section__desc.as-hide-popup-chat
+xoilacxdb.tv##a.odds-comp-logo
+xoilacxdb.tv##a[href*="15.235.211.177"]
+xoilacxdb.tv##div.menu-top-nha-cai
+xoilacxdb.tv##a.btn-8xbet
+xoilacxdb.tv##div.team-live
+xoilacxdb.tv##div.teambox__odds-container
+xoilacxdb.tv##div.marquee-container
+xoilacxdb.tv##div.mobile-odds-container
+xoilacxdb.tv##div.row.as-hide-popup-chat
+xoilacxdb.tv##footer
+
 lgworld.com##div.top-bar
 lgworld.com##div.menu-top-nc
 lgworld.com##section.highlights_box
@@ -535,6 +551,25 @@ xoilaczmz.co##div.match-detail__offer
 xoilaczmz.co##div.as-hide-popup-chat
 xoilaczmz.co##div.mobile-odds-container
 xoilaczmz.co##footer
+
+xoilaczdd.tv##div.row-front-page
+xoilaczdd.tv##section.highlights_box
+xoilaczdd.tv##section.xltv-news_box
+xoilaczdd.tv##section.box_content_home
+xoilaczdd.tv##a.btn-company
+xoilaczdd.tv##a.xlz-btn-8xbet.xlz-ads-item
+xoilaczdd.tv##div.topnav-btn
+xoilaczdd.tv##div.title_box
+xoilaczdd.tv##a.odds-comp-logo
+xoilaczdd.tv##a[href*="15.235.211.177"]
+xoilaczdd.tv##div.menu-top-nha-cai
+xoilaczdd.tv##a.btn-8xbet
+xoilaczdd.tv##div.team-live
+xoilaczdd.tv##div.teambox__odds
+xoilaczdd.tv##div.match-detail__offer
+xoilaczdd.tv##div.as-hide-popup-chat
+xoilaczdd.tv##div.mobile-odds-container
+xoilaczdd.tv##footer
 
 phe69.*###adsweb-top-banners
 phe69.*##h1.widget-title
