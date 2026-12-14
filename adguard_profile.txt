@@ -543,7 +543,11 @@ javhdz.*##div.catfish-bottom
 javhdz.*##div.movie-ads
 javhdz.*##div.entry-footer-ads
 javhdz.*##div.movie-ads-underplay
+javhdz.*##div.afs_ads.ad-placement
 javhdz.*##footer
+||qfhbdinu.com^
+||www.qfhbdinu.com^
+*/lsha.css$domain=javhdz.to
 
 javhd.*##div.banner-preload
 javhd.*###vbAdCatfish
