@@ -125,6 +125,22 @@ xoilac.domainkqt.cc##div.odds-button2:style(display: none !important; visibility
 xoilac.domainkqt.cc##div.banner-bottom-11:style(display: none !important; visibility: hidden !important; pointer-events: none !important;)
 xoilacxdh.*##footer
 
+xoilac-xembongda.top##div.top-bar
+xoilac-xembongda.top##div.menu-top-nc
+xoilac-xembongda.top##section.highlights_box
+xoilac-xembongda.top##section.xltv-news_box
+xoilac-xembongda.top##section.section__desc.as-hide-popup-chat
+xoilac-xembongda.top##a.odds-comp-logo
+xoilac-xembongda.top##a[href*="15.235.211.177"]
+xoilac-xembongda.top##div.menu-top-nha-cai
+xoilac-xembongda.top##a.btn-8xbet
+xoilac-xembongda.top##div.team-live
+xoilac-xembongda.top##div.teambox__odds-container
+xoilac-xembongda.top##div.marquee-container
+xoilac-xembongda.top##div.mobile-odds-container
+xoilac-xembongda.top##div.row.as-hide-popup-chat
+xoilac-xembongda.top##footer
+
 xoilac-xembongda.ac##div.top-bar
 xoilac-xembongda.ac##div.menu-top-nc
 xoilac-xembongda.ac##section.highlights_box
@@ -140,7 +156,6 @@ xoilac-xembongda.ac##div.marquee-container
 xoilac-xembongda.ac##div.mobile-odds-container
 xoilac-xembongda.ac##div.row.as-hide-popup-chat
 xoilac-xembongda.ac##footer
-
 
 xoilac-tructiepbongda.ca##div.top-bar
 xoilac-tructiepbongda.ca##div.menu-top-nc
