@@ -655,6 +655,7 @@ xoilac-tructiepbongda.lol##div.teambox__odds
 xoilac-tructiepbongda.lol##div.match-detail__offer
 xoilac-tructiepbongda.lol##div.as-hide-popup-chat
 xoilac-tructiepbongda.lol##div.mobile-odds-container
+xoilac-tructiepbongda.lol##div.topnav-btn.xlz-ads-item
 xoilac-tructiepbongda.lol##footer
 
 phe69.*###adsweb-top-banners
