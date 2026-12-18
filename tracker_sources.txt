@@ -1,0 +1,7 @@
+# Cac URL dang theo doi redirect (1 URL/1 dong)
+# Moi lan chay, script se resolve redirect cua tung URL
+# va them domain dich (va cac domain trung gian) vao nextdns_allowlist.txt
+# Them URL moi chi bang cach them dong vao file nay
+
+https://cobephim.xyz/
+https://u.gy/chophim

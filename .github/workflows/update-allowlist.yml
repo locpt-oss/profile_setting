@@ -1,0 +1,37 @@
+name: Update NextDNS Allowlist
+
+# Chay dinh ky 6 lan/ngay + co the chay tay tu GitHub Actions tab
+on:
+  schedule:
+    - cron: "0 */4 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-allowlist:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run update_allowlist.py
+        run: python update_allowlist.py
+
+      - name: Commit & push if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add nextdns_allowlist.txt
+          if git diff --staged --quiet; then
+            echo "Khong co domain moi, khong can commit."
+          else
+            git commit -m "chore: tu dong cap nhat domain moi vao nextdns_allowlist.txt"
+            git push
+          fi

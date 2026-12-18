@@ -1,0 +1,9 @@
+# NextDNS Allowlist
+# Duong dan nay duoc cap nhat tu dong boi GitHub Actions (update-allowlist.yml)
+# Nguon theo doi: tracker_sources.txt
+# Co the tu them domain vao day (1 domain/1 dong), script se khong ghi trung
+
+cobephim.xyz
+cobephim.homes
+u.gy
+chophim.skin

@@ -6,8 +6,13 @@ import urllib.request
 
 API_KEY = os.environ["NEXTDNS_API_KEY"]
 PROFILE_ID = os.environ["NEXTDNS_PROFILE_ID"]
-BASE_URL = f"https://api.nextdns.io/profiles/{PROFILE_ID}/denylist"
-LIST_FILE = "nextdns_denylist.txt"
+BASE_URL = "https://api.nextdns.io/profiles/{PROFILE_ID}/{list_name}"
+
+# (tên list trên NextDNS, file local tương ứng)
+LISTS = [
+    ("denylist", "nextdns_denylist.txt"),
+    ("allowlist", "nextdns_allowlist.txt"),
+]
 
 HEADERS = {
     "X-Api-Key": API_KEY,
@@ -49,23 +54,34 @@ def api_request(url: str, method: str = "GET", data: dict | None = None):
             raise
 
 
-def get_remote_domains() -> set[str]:
-    res = api_request(BASE_URL, "GET")
+def get_remote_domains(base_url: str) -> set[str]:
+    res = api_request(base_url, "GET")
     return {item["id"].lower() for item in res.get("data", [])}
 
 
-def main():
-    local_domains = load_local_domains(LIST_FILE)
-    remote_domains = get_remote_domains()
+def sync_list(list_name: str, list_file: str):
+    print(f"\n=== Đồng bộ {list_name} ({list_file}) ===")
+    base_url = BASE_URL.format(PROFILE_ID=PROFILE_ID, list_name=list_name)
+    local_domains = load_local_domains(list_file)
+    remote_domains = get_remote_domains(base_url)
 
     to_add = sorted(local_domains - remote_domains)
     print(f"Local: {len(local_domains)} | Remote: {len(remote_domains)}")
     print(f"Cần thêm: {len(to_add)} (Không xóa domain cũ)")
 
     for domain in to_add:
-        api_request(BASE_URL, "POST", {"id": domain, "active": True})
+        api_request(base_url, "POST", {"id": domain, "active": True})
         print(f"[+] Đã thêm: {domain}")
         time.sleep(0.5)  # Nghỉ nửa giây để tránh lỗi 429
+
+
+def main():
+    for list_name, list_file in LISTS:
+        try:
+            sync_list(list_name, list_file)
+        except Exception as e:
+            # Lỗi list nào thì bỏ qua, không làm dừng list kia
+            print(f"[x] Lỗi khi đồng bộ {list_name}: {e}")
 
 
 if __name__ == "__main__":
