@@ -1,0 +1,26 @@
+name: Sync Denylist to NextDNS
+
+on:
+   push:
+      paths:
+         - "nextdns_denylist.txt"
+         - "sync_nextdns.py"
+   workflow_dispatch: # Cho phép bấm chạy thủ công bất cứ lúc nào
+
+jobs:
+   sync:
+      runs-on: ubuntu-latest
+      steps:
+         - name: Checkout repo
+           uses: actions/checkout@v4
+
+         - name: Setup Python
+           uses: actions/setup-python@v5
+           with:
+              python-version: "3.12"
+
+         - name: Run sync script
+           env:
+              NEXTDNS_API_KEY: ${{ secrets.NEXTDNS_API_KEY }}
+              NEXTDNS_PROFILE_ID: ${{ secrets.NEXTDNS_PROFILE_ID }}
+           run: python sync_nextdns.py
