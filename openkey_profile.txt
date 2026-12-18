@@ -1,12 +1,14 @@
 ;Compatible OpenKey Macro Data file for UniKey*** version=1 ***
-3/2:đường 3/2
 2chen:Thiện Chánh#vn2
+3/2:đường 3/2
 ahon:Đút Lót Kiểm Lâm#311
+avse:a với em
 bb:bái baiii
 bctc:báo cáo tài chính
 bd:bắt đầu
 bds:bất động sản
 bg:bao giờ
+bgr:background
 bh:bây giờ
 bhxh:bảo hiểm xã hội
 bn:bao nhiêu
@@ -34,7 +36,7 @@ cthuc:công thức
 ctr:con trai
 cty:công ty
 cuk:chứng khoán
-cukvn:chứng khoán Việt Nam 
+cukvn:chứng khoán Việt Nam
 cviec:công việc
 cxc:chính xác
 db:đặc biệt
@@ -151,6 +153,7 @@ sx:sản xuất
 tb:trung bình
 tgian:thời gian
 thhd:trường học heo đất
+thns:tin học ngôi sao
 tik:tiktok
 tk:tài khoản
 tktq:Tân Kỳ Tân Quý
