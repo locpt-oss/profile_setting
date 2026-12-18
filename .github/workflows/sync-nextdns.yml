@@ -1,9 +1,10 @@
-name: Sync Denylist to NextDNS
+name: Sync Lists to NextDNS
 
 on:
    push:
       paths:
          - "nextdns_denylist.txt"
+         - "nextdns_allowlist.txt"
          - "sync_nextdns.py"
    workflow_dispatch: # Cho phép bấm chạy thủ công bất cứ lúc nào
 

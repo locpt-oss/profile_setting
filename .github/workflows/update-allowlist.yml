@@ -35,3 +35,9 @@ jobs:
             git commit -m "chore: tu dong cap nhat domain moi vao nextdns_allowlist.txt"
             git push
           fi
+
+      - name: Sync lists to NextDNS
+        env:
+          NEXTDNS_API_KEY: ${{ secrets.NEXTDNS_API_KEY }}
+          NEXTDNS_PROFILE_ID: ${{ secrets.NEXTDNS_PROFILE_ID }}
+        run: python sync_nextdns.py
