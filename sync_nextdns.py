@@ -1,5 +1,6 @@
 import json
 import os
+import time
 import urllib.error
 import urllib.request
 
@@ -22,10 +23,8 @@ def load_local_domains(path: str) -> set[str]:
             line = line.strip()
             if not line or line.startswith("#") or line.startswith("!"):
                 continue
-            # Lọc nhanh nếu lỡ copy rule AdGuard dạng ||example.com^
             if line.startswith("||") and "^" in line:
                 line = line[2:].split("^")[0]
-            # Bỏ qua các rule DOM/COSMETIC hoặc có ký tự không phải domain
             if any(c in line for c in ("##", "#@#", "/", " ", "*")):
                 continue
             domains.add(line.lower())
@@ -35,14 +34,19 @@ def load_local_domains(path: str) -> set[str]:
 def api_request(url: str, method: str = "GET", data: dict | None = None):
     body = json.dumps(data).encode("utf-8") if data is not None else None
     req = urllib.request.Request(url, data=body, headers=HEADERS, method=method)
-    try:
-        with urllib.request.urlopen(req) as resp:
-            raw = resp.read().decode("utf-8")
-            return json.loads(raw) if raw else {}
-    except urllib.error.HTTPError as e:
-        err_body = e.read().decode("utf-8", errors="replace")
-        print(f"Lỗi {e.code} tại {method} {url}: {err_body}")
-        raise
+    for attempt in range(3):
+        try:
+            with urllib.request.urlopen(req) as resp:
+                raw = resp.read().decode("utf-8")
+                return json.loads(raw) if raw else {}
+        except urllib.error.HTTPError as e:
+            if e.code == 429 and attempt < 2:
+                print(f"Gặp rate limit (429), tạm nghỉ 5 giây...")
+                time.sleep(5)
+                continue
+            err_body = e.read().decode("utf-8", errors="replace")
+            print(f"Lỗi {e.code} tại {method} {url}: {err_body}")
+            raise
 
 
 def get_remote_domains() -> set[str]:
@@ -55,18 +59,13 @@ def main():
     remote_domains = get_remote_domains()
 
     to_add = sorted(local_domains - remote_domains)
-    to_remove = sorted(remote_domains - local_domains)
-
     print(f"Local: {len(local_domains)} | Remote: {len(remote_domains)}")
-    print(f"Cần thêm: {len(to_add)} | Cần xóa: {len(to_remove)}")
+    print(f"Cần thêm: {len(to_add)} (Không xóa domain cũ)")
 
     for domain in to_add:
         api_request(BASE_URL, "POST", {"id": domain, "active": True})
         print(f"[+] Đã thêm: {domain}")
-
-    for domain in to_remove:
-        api_request(f"{BASE_URL}/{domain}", "DELETE")
-        print(f"[-] Đã xóa: {domain}")
+        time.sleep(0.5)  # Nghỉ nửa giây để tránh lỗi 429
 
 
 if __name__ == "__main__":
