@@ -35,9 +35,14 @@ def load_local_domains(path: str) -> set[str]:
 def api_request(url: str, method: str = "GET", data: dict | None = None):
     body = json.dumps(data).encode("utf-8") if data is not None else None
     req = urllib.request.Request(url, data=body, headers=HEADERS, method=method)
-    with urllib.request.urlopen(req) as resp:
-        raw = resp.read().decode("utf-8")
-        return json.loads(raw) if raw else {}
+    try:
+        with urllib.request.urlopen(req) as resp:
+            raw = resp.read().decode("utf-8")
+            return json.loads(raw) if raw else {}
+    except urllib.error.HTTPError as e:
+        err_body = e.read().decode("utf-8", errors="replace")
+        print(f"Lỗi {e.code} tại {method} {url}: {err_body}")
+        raise
 
 
 def get_remote_domains() -> set[str]:
