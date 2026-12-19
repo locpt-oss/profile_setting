@@ -68,6 +68,7 @@ gtr:giá trị
 gv:giáo viên
 hbua:hôm bữa
 hdh:hệ điều hành
+hdo:hôm đó
 hdsd:hướng dẫn sử dụng
 hh:giờ
 hkia:hôm kia
@@ -161,6 +162,8 @@ tl:trả lời
 tn:tin nhắn
 tnh:thoại ngọc hầu
 tsau:tuần sau
+tsn1:tân sơn nhất
+tsn2:tân sơn nhì
 ttck:thị trường chứng khoán
 ttckvn:thị trường chứng khoán Việt Nam
 ttr:thị trường
