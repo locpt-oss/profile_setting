@@ -1,0 +1,41 @@
+name: Watch Chophim Domain
+
+# Tự phát hiện domain mới của chophim (qua redirect của u.gy/chophim)
+# và thêm @match vào userscript. Tampermonkey sẽ tự update nhờ @updateURL.
+
+on:
+   schedule:
+      - cron: "0 */6 * * *" # Mỗi 6 giờ (GitHub có thể delay vài phút)
+   workflow_dispatch: # Cho phép bấm chạy thủ công
+
+permissions:
+   contents: write # Cần để push commit tự động
+
+jobs:
+   watch:
+      runs-on: ubuntu-latest
+      steps:
+         - name: Checkout repo
+           uses: actions/checkout@v4
+
+         - name: Setup Python
+           uses: actions/setup-python@v5
+           with:
+              python-version: "3.12"
+
+         - name: Check chophim domain via u.gy
+           id: check
+           run: python watch_chophim_domain.py
+
+         - name: Commit & push if changed
+           run: |
+              if [ -n "$(git status --porcelain chophim-anti-popunder.user.js)" ]; then
+                 git config user.name "github-actions[bot]"
+                 git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+                 git add chophim-anti-popunder.user.js
+                 git commit -m "chore: auto-add @match for new chophim domain (${{ steps.check.outputs.domain }})"
+                 git push
+                 echo "Đã push @match mới lên repo."
+              else
+                 echo "Không có thay đổi."
+              fi
