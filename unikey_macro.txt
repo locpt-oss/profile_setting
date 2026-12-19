@@ -14,14 +14,13 @@ bhxh:bảo hiểm xã hội
 bn:bao nhiêu
 bnd:ban đầu
 bsi :bác sĩ
-bth:bình thường
 btinh:bình tĩnh
+bth:bình thường
 bve:bảo vệ
 bvi:bệnh viện
 cbi:chuẩn bị
 cgai:con gái
 cgk:chứng khoán
-chtr:chương trình
 ckcs:chứng khoán cơ sở
 cmt8:cách mạng tháng 8
 cnk:chuyển khoản
@@ -31,14 +30,15 @@ cs:cuộc sống
 cskh:chăm sóc khách hàng
 cta:chúng ta
 ctay:chia tay
+cty:công ty
 cth:công thái học
 cthuc:công thức
 ctr:con trai
-cty:công ty
 cuk:chứng khoán
 cukvn:chứng khoán Việt Nam
 cviec:công việc
 cxc:chính xác
+chtr:chương trình
 db:đặc biệt
 dc:được
 dcn:đánh cẩn thận
@@ -85,6 +85,7 @@ jbot:rừng nó đang ở phía bot, đánh cẩn thận
 jbt:rừng nó đang ở phía bot, đánh cẩn thận
 jtop:rừng nó đang ở phía top, đánh cẩn thận
 jtp:rừng nó đang ở phía top, đánh cẩn thận
+k=:không bằng
 kb:không biết
 kba:không bằng
 kbh:không bao giờ
@@ -98,7 +99,7 @@ ksan:khách sạn
 ksao:không sao
 kte:kinh tế
 ktr:kiểm tra
-k=:không bằng
+lbb:lũy bán bích
 ltt:Lê Trọng Tấn
 mk:mật khẩu
 mn:mọi người
@@ -109,18 +110,19 @@ nch:nói chuyện
 nchu:nói chung
 ndt:nhà đầu tư
 ndtnn:nhà đầu tư nước ngoài
+nt:nhắn tin
+ntmk:Nguyễn Thị Minh Khai
+ntno:như thế nào
+ntny:như thế này
+ntt:Nguyễn Thị Tú
+nvqs:nghĩa vụ quân sự
+nvu:nhiệm vụ
 ng:người
 ngc:ngược
 nghg:ngân hàng
 ngiu:người yêu
 ngta:người ta
 nhg:nhưng
-nt:nhắn tin
-ntmk:Nguyễn Thị Minh Khai
-ntn:như thế nào
-ntt:Nguyễn Thị Tú
-nvqs:nghĩa vụ quân sự
-nvu:nhiệm vụ
 pb:phân biệt
 pdb:đẩy lính vào trụ, dive bot
 pdbot:đẩy lính vào trụ, dive bot
@@ -152,22 +154,24 @@ sv:sinh viên
 sx:sản xuất
 tb:trung bình
 tgian:thời gian
-thhd:trường học heo đất
-thns:tin học ngôi sao
 tik:tiktok
 tk:tài khoản
 tktq:Tân Kỳ Tân Quý
 tl:trả lời
 tn:tin nhắn
-tr:trời
-trc:trước
-trl:trả lời
-trs:trà sữa
+tnh:thoại ngọc hầu
 tsau:tuần sau
 ttck:thị trường chứng khoán
 ttckvn:thị trường chứng khoán Việt Nam
 ttr:thị trường
 tvie:tiếng việt
+thhd:trường học heo đất
+thns:tin học ngôi sao
+tr:trời
+trc:trước
+trch:trường chinh
+trl:trả lời
+trs:trà sữa
 vde:vấn đề
 vdu:ví dụ
 vdv:vận động viên
