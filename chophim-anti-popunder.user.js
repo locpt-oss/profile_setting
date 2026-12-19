@@ -1,8 +1,10 @@
 // ==UserScript==
 // @name         Chophim Anti-Popunder
 // @namespace    local
-// @version      1.2
+// @version      1.3
 // @description  Chặn popunder (tab quảng cáo + điều hướng tinyurl) và ẩn popup/banner quảng cáo của chophim.skin
+// @updateURL    https://raw.githubusercontent.com/locpt-oss/profile_setting/main/chophim-anti-popunder.user.js
+// @downloadURL  https://raw.githubusercontent.com/locpt-oss/profile_setting/main/chophim-anti-popunder.user.js
 // @match        https://chophim.skin/*
 // @match        https://*.chophim.skin/*
 // @run-at       document-start
