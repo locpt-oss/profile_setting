@@ -562,3 +562,16 @@ xnhau.*##div.spot div.fxMidWrap
 xnhau.*##div.spot div.ad-container
 xnhau.*##div.spot div.video-ad-wrap
 xnhau.*##div.spot a[aria-label="Quảng cáo"]
+
+! === START mamphim.space ===
+! Popunder: URL quảng cáo đổi liên tục qua API config -> chặn bằng userscript mamphim-anti-ads.user.js (poison key _usr_pref_set_*)
+! Domain đích quảng cáo (bet/shortlink) - chặn luôn cho chắc:
+||178.128.49.112^
+||154.82.109.158^
+||th3plus.pages.dev^
+||linkroyal.workers.dev^
+! Banner catfish + popup modal quảng cáo (khung sspp):
+mamphim.*##.sspp-area
+mamphim.*##.sspp-modal
+mamphim.*##.modal-backdrop.show:has(.sspp-modal)
+! === END mamphim.space ===
