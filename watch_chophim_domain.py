@@ -2,7 +2,7 @@
 """Watchdog domain chophim.
 
 Theo redirect của https://u.gy/chophim để biết domain hiện tại của trang.
-Nếu domain mới chưa có trong danh sách @match của userscript thì tự thêm
+Nếu domain mới chưa có trong danh sách @match của anti-ads.user.js thì tự thêm
 vào và bump @version. Không đổi gì thì exit 0, file giữ nguyên.
 
 Dùng thủ công (test):
@@ -23,7 +23,7 @@ if hasattr(sys.stdout, "reconfigure"):
     sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 
 FALLBACK_URL = "https://u.gy/chophim"
-SCRIPT_PATH = Path("chophim-anti-popunder.user.js")
+SCRIPT_PATH = Path("anti-ads.user.js")
 UA = "Mozilla/5.0 (compatible; chophim-domain-watchdog)"
 REDIRECT_CODES = (301, 302, 303, 307, 308)
 
