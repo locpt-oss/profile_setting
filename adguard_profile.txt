@@ -574,6 +574,8 @@ xnhau.*##div.spot a[aria-label="Quảng cáo"]
 mamphim.*##.sspp-area
 mamphim.*##.sspp-modal
 mamphim.*##.modal-backdrop.show:has(.sspp-modal)
+mamphim.*##section.faq-section-container
+mamphim.*##footer
 ! === END mamphim.space ===
 
 ! === START onflix.lat ===
@@ -582,7 +584,7 @@ mamphim.*##.modal-backdrop.show:has(.sspp-modal)
 ||c168n.biz^
 ||154.82.109.157^
 ! Popup quảng cáo (overlay z-[100]):
-onflix.lat##div[class*="z-[100]"]
+onflix.*##div[class*="z-[100]"]
 ! === END onflix.lat ===
 
 ! === START cobephim.homes ===
@@ -591,8 +593,8 @@ onflix.lat##div[class*="z-[100]"]
 ||excavatenearbywand.com^
 ||immoveddewani.com^
 ! Banner catfish + popup sspp:
-cobephim.homes##.sspp-area
-cobephim.homes##.sspp-modal
-cobephim.homes##.is-catfish
-cobephim.homes##.is-catfish-top
+cobephim.*##.sspp-area
+cobephim.*##.sspp-modal
+cobephim.*##.is-catfish
+cobephim.*##.is-catfish-top
 ! === END cobephim.homes ===
