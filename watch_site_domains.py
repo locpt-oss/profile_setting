@@ -59,7 +59,12 @@ SITES = [
         # Domain nào KHÔNG được coi là domain mới của site này
         "exclude": ["onflixcdn.com", "onflixstatus.com", "t.me", "google", "gstatic", "facebook"],
     },
-    # cobephim.homes: chưa có link phao -> thêm vào khi user cung cấp
+    {
+        "name": "cobephim",
+        "primary": "cobephim.homes",
+        "fallback": "https://cobephim.xyz",
+        "method": "redirect",
+    },
 ]
 
 
