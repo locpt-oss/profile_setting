@@ -1,7 +1,8 @@
-name: Watch Chophim Domain
+name: Watch Site Domains
 
-# Tự phát hiện domain mới của chophim (qua redirect của u.gy/chophim)
-# và thêm @match vào userscript. Tampermonkey sẽ tự update nhờ @updateURL.
+# Tự phát hiện domain mới của các trang phim (chophim/mamphim/onflix) qua
+# link phao tương ứng, thêm @match vào userscript. Tampermonkey tự update
+# nhờ @updateURL.
 
 on:
    schedule:
@@ -23,17 +24,17 @@ jobs:
            with:
               python-version: "3.12"
 
-         - name: Check chophim domain via u.gy
+         - name: Check domains via fallback links
            id: check
-           run: python watch_chophim_domain.py
+           run: python watch_site_domains.py
 
          - name: Commit & push if changed
            run: |
-              if [ -n "$(git status --porcelain chophim-anti-popunder.user.js)" ]; then
+              if [ -n "$(git status --porcelain anti-ads.user.js)" ]; then
                  git config user.name "github-actions[bot]"
                  git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-                 git add chophim-anti-popunder.user.js
-                 git commit -m "chore: auto-add @match for new chophim domain (${{ steps.check.outputs.domain }})"
+                 git add anti-ads.user.js
+                 git commit -m "chore: auto-add @match for new domain(s): ${{ steps.check.outputs.sites }}"
                  git push
                  echo "Đã push @match mới lên repo."
               else
