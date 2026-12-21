@@ -584,3 +584,15 @@ mamphim.*##.modal-backdrop.show:has(.sspp-modal)
 ! Popup quảng cáo (overlay z-[100]):
 onflix.lat##div[class*="z-[100]"]
 ! === END onflix.lat ===
+
+! === START cobephim.homes ===
+! Popunder throttle bằng cookie popunderShown + chặn window.open: userscript anti-ads.user.js lo
+! 2 script ads bên thứ ba (đang chết DNS nhưng phòng khi hồi sinh):
+||excavatenearbywand.com^
+||immoveddewani.com^
+! Banner catfish + popup sspp:
+cobephim.homes##.sspp-area
+cobephim.homes##.sspp-modal
+cobephim.homes##.is-catfish
+cobephim.homes##.is-catfish-top
+! === END cobephim.homes ===

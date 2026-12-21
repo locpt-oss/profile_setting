@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Anti-Ads Pack
 // @namespace    local
-// @version      1.2
+// @version      1.3
 // @description  Chặn popunder + ẩn banner/popup quảng cáo trên các trang phim (chophim, mamphim, ...). Gộp chung từ chophim-anti-popunder + mamphim-anti-ads.
 // @match        https://chophim.skin/*
 // @match        https://*.chophim.skin/*
@@ -9,6 +9,8 @@
 // @match        https://*.mamphim.space/*
 // @match        https://onflix.lat/*
 // @match        https://*.onflix.lat/*
+// @match        https://cobephim.homes/*
+// @match        https://*.cobephim.homes/*
 // @updateURL    https://raw.githubusercontent.com/locpt-oss/profile_setting/main/anti-ads.user.js
 // @downloadURL  https://raw.githubusercontent.com/locpt-oss/profile_setting/main/anti-ads.user.js
 // @run-at       document-start
@@ -21,6 +23,7 @@
 //     keys: ['key-nguyen-ten-1', 'key-nguyen-ten-2'],  // key ghi nguyên tên
 //     prefixes: ['prefix_'],           // mọi key localStorage bắt đầu bằng prefix cũng bị poison
 //     seedTypes: ['default', 'high'],  // (tùy chọn) key dạng prefix + btoa(type).slice(0,8) — kiểu mamphim
+//     cookies: [['tenCookie']],        // (tùy chọn) cookie throttle kiểu cobephim: set "tenCookie=true" max-age 10 năm
 //   },
 // và thêm 2 dòng @match https://ten-domain.com/* + https://*.ten-domain.com/* ở trên.
 //
@@ -38,6 +41,12 @@
 //     key cooldown theo trang "fast_link_click_time_{home|phim|chu-de}" (12 phút);
 //     HẾT cooldown thì window.open(link clicked) + location.href = bit.ly/... CƯỚP TAB
 //     (KHÔNG kiểm tra kết quả window.open -> poison key là bắt buộc).
+// - cobephim.homes (chunk layout-9521506*.js + 5381-*.js):
+//   + Popunder: click đầu tiên ở trang chủ -> window.open(linkQuangCao, "_blank")
+//     (KHÔNG cướp tab hiện tại); throttle bằng COOKIE "popunderShown=true" (24h),
+//     exempt premium + click trong .sspp-modal/.is-catfish/.is-catfish-top.
+//     -> poison cookie max-age 10 năm + chặn window.open là chết hẳn.
+//   + Banner: khung .sspp-area (is-3x2), .is-catfish* — ẩn bằng AdGuard filter.
 //
 // === CHIẾN LƯỢC (4 lớp, áp dụng cho mọi site trong SITES) ===
 // 1. Poison key throttle/ẩn banner ra tương lai 10 năm.
@@ -74,6 +83,12 @@
       prefixes: ['fast_link_click_time_'],
       seedTypes: [],
     },
+    'cobephim.homes': {
+      keys: [],
+      prefixes: [],
+      seedTypes: [],
+      cookies: [['popunderShown']],
+    },
   };
 
   // Find config cho hostname hiện tại (bỏ www., cho phép subdomain)
@@ -98,6 +113,10 @@
           if (k && k.startsWith(p)) toFix.push(k);
         }
         for (const k of toFix) localStorage.setItem(k, FAR_FUTURE);
+      }
+      // Poison cookie throttle (kiểu cobephim: kiểm tra document.cookie.includes("ten=true"))
+      for (const [name] of cfg.cookies || []) {
+        document.cookie = `${name}=true; path=/; max-age=${365 * 24 * 3600 * 10}`;
       }
     } catch (e) { /* ignore */ }
   }
