@@ -1,12 +1,14 @@
 // ==UserScript==
 // @name         Anti-Ads Pack
 // @namespace    local
-// @version      1.1
+// @version      1.2
 // @description  Chặn popunder + ẩn banner/popup quảng cáo trên các trang phim (chophim, mamphim, ...). Gộp chung từ chophim-anti-popunder + mamphim-anti-ads.
 // @match        https://chophim.skin/*
 // @match        https://*.chophim.skin/*
 // @match        https://mamphim.space/*
 // @match        https://*.mamphim.space/*
+// @match        https://onflix.lat/*
+// @match        https://*.onflix.lat/*
 // @updateURL    https://raw.githubusercontent.com/locpt-oss/profile_setting/main/anti-ads.user.js
 // @downloadURL  https://raw.githubusercontent.com/locpt-oss/profile_setting/main/anti-ads.user.js
 // @run-at       document-start
@@ -30,6 +32,12 @@
 //   "_usr_pref_set_<btoa(type).slice(0,8)>" (~60 phút); HẾT cooldown mới
 //   window.open(link) rồi location.replace(adUrl) — window.open bị chặn là popunder tự cancel.
 //   Banner/popup: khung .sspp-area / .sspp-modal (ẩn bằng AdGuard filter, xem adguard_profile.txt).
+// - onflix.lat (chunk 5b17f82f8abdaf26.js):
+//   + Popup khi tải trang: key "feature_popup_closed_time", hiện lại sau 2 giờ (72e5 ms).
+//   + "FastLink" popunder: listener capture mọi click trên /, /phim, /chu-de;
+//     key cooldown theo trang "fast_link_click_time_{home|phim|chu-de}" (12 phút);
+//     HẾT cooldown thì window.open(link clicked) + location.href = bit.ly/... CƯỚP TAB
+//     (KHÔNG kiểm tra kết quả window.open -> poison key là bắt buộc).
 //
 // === CHIẾN LƯỢC (4 lớp, áp dụng cho mọi site trong SITES) ===
 // 1. Poison key throttle/ẩn banner ra tương lai 10 năm.
@@ -55,6 +63,16 @@
       keys: [],
       prefixes: ['_usr_pref_set_'],
       seedTypes: ['default', 'high', 'low', 'video', 'watch', 'main', 'top', 'popup', 'banner'],
+    },
+    'onflix.lat': {
+      keys: [
+        'feature_popup_closed_time',
+        'fast_link_click_time_home',
+        'fast_link_click_time_phim',
+        'fast_link_click_time_chu-de',
+      ],
+      prefixes: ['fast_link_click_time_'],
+      seedTypes: [],
     },
   };
 

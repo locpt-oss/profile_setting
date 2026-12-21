@@ -575,3 +575,12 @@ mamphim.*##.sspp-area
 mamphim.*##.sspp-modal
 mamphim.*##.modal-backdrop.show:has(.sspp-modal)
 ! === END mamphim.space ===
+
+! === START onflix.lat ===
+! Popunder "FastLink" (cướp tab qua location.href) + popup khi tải trang: chặn bằng userscript anti-ads.user.js
+! (poison key feature_popup_closed_time + fast_link_click_time_*)
+||c168n.biz^
+||154.82.109.157^
+! Popup quảng cáo (overlay z-[100]):
+onflix.lat##div[class*="z-[100]"]
+! === END onflix.lat ===
