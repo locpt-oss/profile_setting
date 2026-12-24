@@ -510,6 +510,27 @@ xoilac-bongdatructiep.io##div.as-hide-popup-chat
 xoilac-bongdatructiep.io##div.mobile-odds-container
 xoilac-bongdatructiep.io##footer
 
+! --- xoilaczde.tv (thêm tự động 2026-12-24) ---
+
+xoilaczde.tv##div.row-front-page
+xoilaczde.tv##section.highlights_box
+xoilaczde.tv##section.xltv-news_box
+xoilaczde.tv##section.box_content_home
+xoilaczde.tv##a.btn-company
+xoilaczde.tv##a.xlz-btn-8xbet.xlz-ads-item
+xoilaczde.tv##div.topnav-btn
+xoilaczde.tv##div.title_box
+xoilaczde.tv##a.odds-comp-logo
+xoilaczde.tv##a[href*="15.235.211.177"]
+xoilaczde.tv##div.menu-top-nha-cai
+xoilaczde.tv##a.btn-8xbet
+xoilaczde.tv##div.team-live
+xoilaczde.tv##div.teambox__odds
+xoilaczde.tv##div.match-detail__offer
+xoilaczde.tv##div.as-hide-popup-chat
+xoilaczde.tv##div.mobile-odds-container
+xoilaczde.tv##footer
+
 ! === END xoilacz.ca | xoilacz.co ===
 
 phe69.*###adsweb-top-banners
