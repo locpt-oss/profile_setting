@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Anti-Ads Pack
 // @namespace    local
-// @version      1.5
+// @version      1.6
 // @description  Chặn popunder + popup + catfish + banner quảng cáo trên các trang phim (chophim, mamphim, onflix, cobephim, bapphim). Gộp chung từ chophim-anti-popunder + mamphim-bapphim-anti-ads.
 // @match        https://chophim.skin/*
 // @match        https://*.chophim.skin/*
@@ -65,6 +65,9 @@
 // - bapphim.com (bundle index-*.js, phân tích 25/12/2026): KHÔNG có hạ tầng quảng cáo
 //   (0 window.open, 0 URL ngoài, chữ "quảng cáo" duy nhất là marketing "0% Quảng cáo").
 //   Entry của nó chỉ là lưới an toàn: nếu sau này site thêm popunder/popup thì vẫn bị chặn.
+// v1.6 (25/12/2026): FIX BUG critical — cfg lấy từ Object.keys().find() là
+//   STRING key chứ không phải object config → poison/adHosts/stripApis âm thầm
+//   không chạy trên mọi site (chỉ window.open còn sống). Giờ tra SITES[key].
 //
 // === CHIẾN LƯỢC ===
 // Lớp 1: Poison key throttle/ẩn banner ra tương lai 10 năm (+cookie, +seed key mamphim).
@@ -156,10 +159,13 @@
   };
 
   // Find config cho hostname hiện tại (bỏ www., cho phép subdomain)
+  // LƯU Ý: phải tra SITES[siteKey] — Object.keys().find() chỉ trả về KEY (string),
+  // từng làm cfg.adHosts/cfg.keys undefined âm thầm (bug v1.4–v1.5).
   const host = location.hostname.replace(/^www\./, '');
-  const cfg = Object.keys(SITES).find(
+  const siteKey = Object.keys(SITES).find(
     d => host === d || host.endsWith('.' + d)
   );
+  const cfg = siteKey ? SITES[siteKey] : null;
 
   if (!cfg) return; // site chưa cấu hình -> không làm gì
 
