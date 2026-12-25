@@ -1,8 +1,8 @@
 // ==UserScript==
 // @name         Anti-Ads Pack
 // @namespace    local
-// @version      1.3
-// @description  Chặn popunder + ẩn banner/popup quảng cáo trên các trang phim (chophim, mamphim, ...). Gộp chung từ chophim-anti-popunder + mamphim-anti-ads.
+// @version      1.4
+// @description  Chặn popunder + popup + catfish + banner quảng cáo trên các trang phim (chophim, mamphim, onflix, cobephim, bapphim). Gộp chung từ chophim-anti-popunder + mamphim-bapphim-anti-ads.
 // @match        https://chophim.skin/*
 // @match        https://*.chophim.skin/*
 // @match        https://mamphim.space/*
@@ -11,6 +11,8 @@
 // @match        https://*.onflix.lat/*
 // @match        https://cobephim.homes/*
 // @match        https://*.cobephim.homes/*
+// @match        https://bapphim.com/*
+// @match        https://*.bapphim.com/*
 // @updateURL    https://raw.githubusercontent.com/locpt-oss/profile_setting/main/anti-ads.user.js
 // @downloadURL  https://raw.githubusercontent.com/locpt-oss/profile_setting/main/anti-ads.user.js
 // @run-at       document-start
@@ -24,8 +26,11 @@
 //     prefixes: ['prefix_'],           // mọi key localStorage bắt đầu bằng prefix cũng bị poison
 //     seedTypes: ['default', 'high'],  // (tùy chọn) key dạng prefix + btoa(type).slice(0,8) — kiểu mamphim
 //     cookies: [['tenCookie']],        // (tùy chọn) cookie throttle kiểu cobephim: set "tenCookie=true" max-age 10 năm
+//     adHosts: ['quang-cao.com'],      // (tùy chọn) domain quảng cáo: chặn click + gỡ khỏi DOM
+//     stripApis: [/\/config\/list/],   // (tùy chọn) regex URL API: hook fetch/XHR, bóc node result.ads
 //   },
 // và thêm 2 dòng @match https://ten-domain.com/* + https://*.ten-domain.com/* ở trên.
+// Domain mới được watchdog GitHub Actions tự thêm (watch_site_domains.py).
 //
 // === NGUỒN GỐC (đã xác chứng từ mã nguồn trang) ===
 // - chophim.skin (chunk 80a03b1a*.js): popunder throttle key "chophim:popunder-last-shown"
@@ -34,7 +39,11 @@
 // - mamphim.space (chunk 15k23_1y8am7m.js): popunder cooldown key
 //   "_usr_pref_set_<btoa(type).slice(0,8)>" (~60 phút); HẾT cooldown mới
 //   window.open(link) rồi location.replace(adUrl) — window.open bị chặn là popunder tự cancel.
-//   Banner/popup: khung .sspp-area / .sspp-modal (ẩn bằng AdGuard filter, xem adguard_profile.txt).
+//   Popup/catfish/banner/popunder URLs serve từ API https://api.mamphim.site/api/v1/config/list
+//   (node result.ads) — hook fetch/XHR bóc node này là mọi slot quảng cáo rỗng hẳn (đã test live).
+//   Domain ads đã xác chứng 25/12/2026: th3plus.pages.dev, shortlink.linkroyal.workers.dev,
+//   ok999.me, 178.128.49.112, 154.82.109.158, bit.ly. Banner còn ẩn thêm bằng AdGuard
+//   filter .sspp-area / .sspp-modal (adguard_profile.txt).
 // - onflix.lat (chunk 5b17f82f8abdaf26.js):
 //   + Popup khi tải trang: key "feature_popup_closed_time", hiện lại sau 2 giờ (72e5 ms).
 //   + "FastLink" popunder: listener capture mọi click trên /, /phim, /chu-de;
@@ -47,15 +56,23 @@
 //     exempt premium + click trong .sspp-modal/.is-catfish/.is-catfish-top.
 //     -> poison cookie max-age 10 năm + chặn window.open là chết hẳn.
 //   + Banner: khung .sspp-area (is-3x2), .is-catfish* — ẩn bằng AdGuard filter.
+// - bapphim.com (bundle index-*.js, phân tích 25/12/2026): KHÔNG có hạ tầng quảng cáo
+//   (0 window.open, 0 URL ngoài, chữ "quảng cáo" duy nhất là marketing "0% Quảng cáo").
+//   Entry của nó chỉ là lưới an toàn: nếu sau này site thêm popunder/popup thì vẫn bị chặn.
 //
-// === CHIẾN LƯỢC (4 lớp, áp dụng cho mọi site trong SITES) ===
-// 1. Poison key throttle/ẩn banner ra tương lai 10 năm.
-// 2. Re-poison trước MỌI click (capture, document-start) — bít cửa sổ tranh chấp.
-// 3. Chặn window.open — cả 2 site chỉ dùng nó cho popunder, link thật là thẻ <a>.
-// 4. setInterval re-poison phòng thân nếu trang reset key.
+// === CHIẾN LƯỢC ===
+// Lớp 1: Poison key throttle/ẩn banner ra tương lai 10 năm (+cookie, +seed key mamphim).
+// Lớp 2: Re-poison trước MỌI click (capture, document-start) — bít cửa sổ tranh chấp.
+// Lớp 3: Chặn window.open — các site chỉ dùng nó cho popunder, link thật là thẻ <a>.
+//         (mamphim: window.open trả null => popunder KHÔNG cướp tab, tự cancel.)
+// Lớp 4: Hook fetch/XHR bóc node result.ads khỏi API cấu hình ads (mamphim) —
+//         popup/catfish/banner không bao giờ được render.
+// Lớp 5: Chặn click + gỡ DOM phần tử dẫn tới domain quảng cáo đã xác chứng (adHosts).
+// Lớp 6: setInterval re-poison + sweep phòng thân nếu trang reset key / chèn lại ads.
 (function () {
   'use strict';
 
+  const TAG = '[Anti-Ads Pack]';
   const FAR_FUTURE = String(Date.now() + 10 * 365 * 24 * 3600 * 1000);
 
   const SITES = {
@@ -72,6 +89,17 @@
       keys: [],
       prefixes: ['_usr_pref_set_'],
       seedTypes: ['default', 'high', 'low', 'video', 'watch', 'main', 'top', 'popup', 'banner'],
+      // Domain ads xác chứng từ API config/list (25/12/2026)
+      adHosts: [
+        'th3plus.pages.dev',
+        'linkroyal.workers.dev',
+        'ok999.me',
+        '178.128.49.112',
+        '154.82.109.158',
+        'bit.ly',
+      ],
+      // API serve cấu hình ads -> bóc node result.ads
+      stripApis: [/\/(config\/list|ads)(\?|$)/i],
     },
     'onflix.lat': {
       keys: [
@@ -89,6 +117,12 @@
       seedTypes: [],
       cookies: [['popunderShown']],
     },
+    'bapphim.com': {
+      // Site hiện không có ads — entry này chỉ là lưới an toàn (chặn window.open)
+      keys: [],
+      prefixes: [],
+      seedTypes: [],
+    },
   };
 
   // Find config cho hostname hiện tại (bỏ www., cho phép subdomain)
@@ -97,8 +131,10 @@
     d => host === d || host.endsWith('.' + d)
   );
 
+  if (!cfg) return; // site chưa cấu hình -> không làm gì
+
+  // ---------- Poison key/cookie ----------
   function poison() {
-    if (!cfg) return;
     try {
       for (const k of cfg.keys || []) localStorage.setItem(k, FAR_FUTURE);
       // Seed key dạng prefix + btoa(type).slice(0,8) (kiểu mamphim)
@@ -114,25 +150,109 @@
         }
         for (const k of toFix) localStorage.setItem(k, FAR_FUTURE);
       }
-      // Poison cookie throttle (kiểu cobephim: kiểm tra document.cookie.includes("ten=true"))
+      // Poison cookie throttle (kiểu cobephim)
       for (const [name] of cfg.cookies || []) {
         document.cookie = `${name}=true; path=/; max-age=${365 * 24 * 3600 * 10}`;
       }
     } catch (e) { /* ignore */ }
   }
 
-  if (!cfg) return; // site chưa cấu hình -> không làm gì
-
-  // Lớp 1 + seed
+  // Lớp 1 + 2 + 6(poison)
   poison();
-  // Lớp 2: re-poison trước mọi click
   document.addEventListener('click', poison, true);
-  // Lớp 4: phòng thân định kỳ
   setInterval(poison, 5000);
 
-  // Lớp 3: chặn window.open
+  // ---------- Lớp 3: chặn window.open ----------
   window.open = function (url) {
-    console.log('[Anti-Ads Pack] Chặn window.open ->', String(url || '').slice(0, 120) || '(empty)');
+    console.log(TAG, 'Chặn window.open ->', String(url || '').slice(0, 120) || '(empty)');
     return null;
   };
+
+  // ---------- Lớp 4: bóc ads khỏi API cấu hình (stripApis) ----------
+  if (cfg.stripApis && cfg.stripApis.length) {
+    const isStripUrl = (u) => cfg.stripApis.some(rx => rx.test(String(u || '')));
+    const scrubAds = (json) => {
+      try {
+        if (json && json.result && json.result.ads) {
+          json.result.ads = {}; // giữ node để component không lỗi, nhưng rỗng
+          console.log(TAG, 'Đã bóc quảng cáo khỏi API cấu hình');
+        }
+      } catch (e) { /* ignore */ }
+      return json;
+    };
+
+    const origFetch = window.fetch;
+    window.fetch = async function (input) {
+      const url = typeof input === 'string' ? input : (input && input.url) || '';
+      const resp = await origFetch.apply(this, arguments);
+      if (isStripUrl(url)) {
+        try {
+          const parsed = scrubAds(JSON.parse(await resp.clone().text()));
+          if (parsed) {
+            return new Response(JSON.stringify(parsed), {
+              status: resp.status, statusText: resp.statusText, headers: resp.headers,
+            });
+          }
+        } catch (e) { /* fallback: trả response gốc */ }
+      }
+      return resp;
+    };
+
+    // Phòng khi site dùng axios/XHR
+    const origXhrOpen = XMLHttpRequest.prototype.open;
+    const origXhrSend = XMLHttpRequest.prototype.send;
+    XMLHttpRequest.prototype.open = function (method, url) {
+      this.__antiAdsUrl = String(url || '');
+      return origXhrOpen.apply(this, arguments);
+    };
+    XMLHttpRequest.prototype.send = function () {
+      if (isStripUrl(this.__antiAdsUrl)) {
+        this.addEventListener('readystatechange', function () {
+          if (this.readyState === 4) {
+            try {
+              const parsed = scrubAds(JSON.parse(this.responseText));
+              Object.defineProperty(this, 'responseText', { value: JSON.stringify(parsed) });
+            } catch (e) { /* ignore */ }
+          }
+        });
+      }
+      return origXhrSend.apply(this, arguments);
+    };
+  }
+
+  // ---------- Lớp 5: chặn click + gỡ DOM link quảng cáo (adHosts) ----------
+  if (cfg.adHosts && cfg.adHosts.length) {
+    const AD_RE = new RegExp(
+      '(https?:)?//(' + cfg.adHosts.map(h => h.replace(/\./g, '\\.')).join('|') + ')',
+      'i'
+    );
+    const isAdUrl = (u) => AD_RE.test(String(u || ''));
+
+    document.addEventListener('click', function (e) {
+      const a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+      if (a && isAdUrl(a.href)) {
+        console.log(TAG, 'Chặn click link quảng cáo ->', a.href.slice(0, 120));
+        e.preventDefault();
+        e.stopImmediatePropagation();
+      }
+    }, true);
+
+    // Lớp 6(sweep): gỡ phần tử quảng cáo còn sót / bị chèn lại
+    const sweep = () => {
+      try {
+        document.querySelectorAll('a[href]').forEach(a => {
+          if (isAdUrl(a.href)) {
+            const box = a.parentElement && a.parentElement.tagName !== 'BODY' ? a.parentElement : a;
+            box.remove();
+          }
+        });
+      } catch (e) { /* ignore */ }
+    };
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', () => { sweep(); setInterval(sweep, 2000); });
+    } else {
+      sweep();
+      setInterval(sweep, 2000);
+    }
+  }
 })();
