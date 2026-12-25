@@ -312,6 +312,24 @@ xoilac-xembongda.vip##div.mobile-odds-container
 xoilac-xembongda.vip##div.row.as-hide-popup-chat
 xoilac-xembongda.vip##footer
 
+! --- xoilac-xembongda.cc (thêm tự động 2026-12-25) ---
+
+xoilac-xembongda.cc##div.top-bar
+xoilac-xembongda.cc##div.menu-top-nc
+xoilac-xembongda.cc##section.highlights_box
+xoilac-xembongda.cc##section.xltv-news_box
+xoilac-xembongda.cc##section.section__desc.as-hide-popup-chat
+xoilac-xembongda.cc##a.odds-comp-logo
+xoilac-xembongda.cc##a[href*="15.235.211.177"]
+xoilac-xembongda.cc##div.menu-top-nha-cai
+xoilac-xembongda.cc##a.btn-8xbet
+xoilac-xembongda.cc##div.team-live
+xoilac-xembongda.cc##div.teambox__odds-container
+xoilac-xembongda.cc##div.marquee-container
+xoilac-xembongda.cc##div.mobile-odds-container
+xoilac-xembongda.cc##div.row.as-hide-popup-chat
+xoilac-xembongda.cc##footer
+
 ! === END xoilac86 ===
 ! === START xoilacz.ca | xoilacz.co ===
 xoilaczdb.tv##div.row-front-page
@@ -530,6 +548,27 @@ xoilaczde.tv##div.match-detail__offer
 xoilaczde.tv##div.as-hide-popup-chat
 xoilaczde.tv##div.mobile-odds-container
 xoilaczde.tv##footer
+
+! --- xoilac-tructiepbongda.top (thêm tự động 2026-12-25) ---
+
+xoilac-tructiepbongda.top##div.row-front-page
+xoilac-tructiepbongda.top##section.highlights_box
+xoilac-tructiepbongda.top##section.xltv-news_box
+xoilac-tructiepbongda.top##section.box_content_home
+xoilac-tructiepbongda.top##a.btn-company
+xoilac-tructiepbongda.top##a.xlz-btn-8xbet.xlz-ads-item
+xoilac-tructiepbongda.top##div.topnav-btn
+xoilac-tructiepbongda.top##div.title_box
+xoilac-tructiepbongda.top##a.odds-comp-logo
+xoilac-tructiepbongda.top##a[href*="15.235.211.177"]
+xoilac-tructiepbongda.top##div.menu-top-nha-cai
+xoilac-tructiepbongda.top##a.btn-8xbet
+xoilac-tructiepbongda.top##div.team-live
+xoilac-tructiepbongda.top##div.teambox__odds
+xoilac-tructiepbongda.top##div.match-detail__offer
+xoilac-tructiepbongda.top##div.as-hide-popup-chat
+xoilac-tructiepbongda.top##div.mobile-odds-container
+xoilac-tructiepbongda.top##footer
 
 ! === END xoilacz.ca | xoilacz.co ===
 
