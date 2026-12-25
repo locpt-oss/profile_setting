@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Anti-Ads Pack
 // @namespace    local
-// @version      1.4
+// @version      1.5
 // @description  Chặn popunder + popup + catfish + banner quảng cáo trên các trang phim (chophim, mamphim, onflix, cobephim, bapphim). Gộp chung từ chophim-anti-popunder + mamphim-bapphim-anti-ads.
 // @match        https://chophim.skin/*
 // @match        https://*.chophim.skin/*
@@ -27,6 +27,7 @@
 //     seedTypes: ['default', 'high'],  // (tùy chọn) key dạng prefix + btoa(type).slice(0,8) — kiểu mamphim
 //     cookies: [['tenCookie']],        // (tùy chọn) cookie throttle kiểu cobephim: set "tenCookie=true" max-age 10 năm
 //     adHosts: ['quang-cao.com'],      // (tùy chọn) domain quảng cáo: chặn click + gỡ khỏi DOM
+//     adImgHosts: ['anh-qc.com'],       // (tùy chọn) CDN ảnh quảng cáo: gỡ ảnh + khung chứa
 //     stripApis: [/\/config\/list/],   // (tùy chọn) regex URL API: hook fetch/XHR, bóc node result.ads
 //   },
 // và thêm 2 dòng @match https://ten-domain.com/* + https://*.ten-domain.com/* ở trên.
@@ -56,6 +57,11 @@
 //     exempt premium + click trong .sspp-modal/.is-catfish/.is-catfish-top.
 //     -> poison cookie max-age 10 năm + chặn window.open là chết hẳn.
 //   + Banner: khung .sspp-area (is-3x2), .is-catfish* — ẩn bằng AdGuard filter.
+// - onflix.lat (DOM 25/12/2026): 82 link/ảnh quảng cáo SSR thẳng vào HTML (không qua API riêng).
+//   Banner GIF 360px từ cdn.upanhlaylink.com trỏ tới tinyurl.com, cm8839.vip, c168n.biz,
+//   th3plus.pages.dev, 154.82.109.157, shortlink.linkroyal.workers.dev. Popup + FastLink
+//   popunder đã có poison key phía trên; adHosts chặn phần còn lại. www.rophim.stream là
+//   link bạn "Rổ Phim" ở footer — KHÔNG chặn.
 // - bapphim.com (bundle index-*.js, phân tích 25/12/2026): KHÔNG có hạ tầng quảng cáo
 //   (0 window.open, 0 URL ngoài, chữ "quảng cáo" duy nhất là marketing "0% Quảng cáo").
 //   Entry của nó chỉ là lưới an toàn: nếu sau này site thêm popunder/popup thì vẫn bị chặn.
@@ -84,6 +90,18 @@
       ],
       prefixes: [],
       seedTypes: [],
+      // Domain ads xác chứng từ chunk 80a03b1a*.js
+      adHosts: [
+        'tinyurl.com',
+        'bartererfaxtingling.com',
+        'adready.vip',
+        '789b668.me',
+        'c168n.biz',
+        'hpasoj.cc',
+        'thlink.pages.dev',
+        'linkroyal.workers.dev',
+        'bit.ly',
+      ],
     },
     'mamphim.space': {
       keys: [],
@@ -110,6 +128,18 @@
       ],
       prefixes: ['fast_link_click_time_'],
       seedTypes: [],
+      // Domain ads xác chứng từ DOM 25/12/2026 (82 link trong HTML SSR)
+      adHosts: [
+        'tinyurl.com',
+        'cm8839.vip',
+        'c168n.biz',
+        'th3plus.pages.dev',
+        '154.82.109.157',
+        'linkroyal.workers.dev',
+        'bit.ly',
+      ],
+      // CDN ảnh quảng cáo (GIF banner/catfish)
+      adImgHosts: ['upanhlaylink.com'],
     },
     'cobephim.homes': {
       keys: [],
@@ -248,11 +278,24 @@
         });
       } catch (e) { /* ignore */ }
     };
+    // Gỡ ảnh từ CDN quảng cáo (kèm khung chứa)
+    const imgHosts = cfg.adImgHosts || [];
+    const sweepImgs = () => {
+      try {
+        document.querySelectorAll('img[src]').forEach(img => {
+          if (imgHosts.some(h => img.src.includes(h))) {
+            const box = img.closest('a') || (img.parentElement && img.parentElement.tagName !== 'BODY' ? img.parentElement : img);
+            box.remove();
+          }
+        });
+      } catch (e) { /* ignore */ }
+    };
+    const sweepAll = imgHosts.length ? () => { sweep(); sweepImgs(); } : sweep;
     if (document.readyState === 'loading') {
-      document.addEventListener('DOMContentLoaded', () => { sweep(); setInterval(sweep, 2000); });
+      document.addEventListener('DOMContentLoaded', () => { sweepAll(); setInterval(sweepAll, 2000); });
     } else {
-      sweep();
-      setInterval(sweep, 2000);
+      sweepAll();
+      setInterval(sweepAll, 2000);
     }
   }
 })();
