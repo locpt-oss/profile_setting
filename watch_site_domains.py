@@ -35,12 +35,6 @@ REDIRECT_CODES = (301, 302, 303, 307, 308)
 
 SITES = [
     {
-        "name": "chophim",
-        "primary": "chophim.skin",
-        "fallback": "https://u.gy/chophim",
-        "method": "redirect",
-    },
-    {
         "name": "mamphim",
         "primary": "mamphim.space",
         "fallback": "https://mamphim.site",
@@ -57,7 +51,14 @@ SITES = [
             r'property="og:url"[^>]*content="https?://([^/"\']+)',
         ],
         # Domain nào KHÔNG được coi là domain mới của site này
-        "exclude": ["onflixcdn.com", "onflixstatus.com", "t.me", "google", "gstatic", "facebook"],
+        "exclude": [
+            "onflixcdn.com",
+            "onflixstatus.com",
+            "t.me",
+            "google",
+            "gstatic",
+            "facebook",
+        ],
     },
     {
         "name": "cobephim",
@@ -129,7 +130,9 @@ def resolve_via_fallback(site: dict) -> str | None:
         for m in re.findall(pat, html, re.I):
             if not any(bad in m.lower() for bad in exclude):
                 return m
-    print(f"  Không tìm thấy domain trong trang phao (patterns: {len(site.get('patterns', []))})")
+    print(
+        f"  Không tìm thấy domain trong trang phao (patterns: {len(site.get('patterns', []))})"
+    )
     return None
 
 
@@ -157,8 +160,7 @@ def add_match(host: str) -> bool:
         print("  Không tìm thấy khối metadata -> bỏ qua.")
         return False
     match_lines = [
-        i for i, l in enumerate(lines)
-        if "@match" in l and meta_start < i < meta_end
+        i for i, l in enumerate(lines) if "@match" in l and meta_start < i < meta_end
     ]
     if not match_lines:
         print("  File không có dòng @match nào trong metadata -> bỏ qua.")
@@ -190,7 +192,9 @@ def check_site(site: dict, test_host: str | None) -> bool:
     print(f"[{name}] {primary} CHẾT -> dò link phao {site['fallback']}...")
     host = resolve_via_fallback(site)
     if not host or host == primary:
-        print(f"[{name}] Không xác định được domain mới (got: {host}) -> chờ lần chạy sau.")
+        print(
+            f"[{name}] Không xác định được domain mới (got: {host}) -> chờ lần chạy sau."
+        )
         return False
     if not is_alive(f"https://{host}/"):
         print(f"[{name}] Domain mới {host} cũng không phản hồi -> chờ lần chạy sau.")
@@ -201,7 +205,9 @@ def check_site(site: dict, test_host: str | None) -> bool:
 
 def main() -> int:
     parser = argparse.ArgumentParser()
-    parser.add_argument("--site", help="Tên site (chophim/mamphim/onflix) khi dùng --host")
+    parser.add_argument(
+        "--site", help="Tên site (chophim/mamphim/onflix) khi dùng --host"
+    )
     parser.add_argument("--host", help="Dùng domain giả lập này để test (bỏ qua phao)")
     parser.add_argument("--only", help="Chỉ chạy các site này, phân tách bằng dấu phẩy")
     args = parser.parse_args()
