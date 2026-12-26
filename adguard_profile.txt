@@ -317,6 +317,24 @@ xoilac-xembongda.com##div.mobile-odds-container
 xoilac-xembongda.com##div.row.as-hide-popup-chat
 xoilac-xembongda.com##footer
 
+! --- xoilactv-xembongda.vip (thêm tự động 2026-12-26) ---
+
+xoilactv-xembongda.vip##div.top-bar
+xoilactv-xembongda.vip##div.menu-top-nc
+xoilactv-xembongda.vip##section.highlights_box
+xoilactv-xembongda.vip##section.xltv-news_box
+xoilactv-xembongda.vip##section.section__desc.as-hide-popup-chat
+xoilactv-xembongda.vip##a.odds-comp-logo
+xoilactv-xembongda.vip##a[href*="15.235.211.177"]
+xoilactv-xembongda.vip##div.menu-top-nha-cai
+xoilactv-xembongda.vip##a.btn-8xbet
+xoilactv-xembongda.vip##div.team-live
+xoilactv-xembongda.vip##div.teambox__odds-container
+xoilactv-xembongda.vip##div.marquee-container
+xoilactv-xembongda.vip##div.mobile-odds-container
+xoilactv-xembongda.vip##div.row.as-hide-popup-chat
+xoilactv-xembongda.vip##footer
+
 ! === END xoilac86 ===
 ! === START xoilacz.ca | xoilacz.co ===
 xoilaczdb.tv##div.row-front-page
@@ -556,6 +574,27 @@ xoilac-tructiepbongda.top##div.match-detail__offer
 xoilac-tructiepbongda.top##div.as-hide-popup-chat
 xoilac-tructiepbongda.top##div.mobile-odds-container
 xoilac-tructiepbongda.top##footer
+
+! --- xoilac-bongdatructiep.lol (thêm tự động 2026-12-26) ---
+
+xoilac-bongdatructiep.lol##div.row-front-page
+xoilac-bongdatructiep.lol##section.highlights_box
+xoilac-bongdatructiep.lol##section.xltv-news_box
+xoilac-bongdatructiep.lol##section.box_content_home
+xoilac-bongdatructiep.lol##a.btn-company
+xoilac-bongdatructiep.lol##a.xlz-btn-8xbet.xlz-ads-item
+xoilac-bongdatructiep.lol##div.topnav-btn
+xoilac-bongdatructiep.lol##div.title_box
+xoilac-bongdatructiep.lol##a.odds-comp-logo
+xoilac-bongdatructiep.lol##a[href*="15.235.211.177"]
+xoilac-bongdatructiep.lol##div.menu-top-nha-cai
+xoilac-bongdatructiep.lol##a.btn-8xbet
+xoilac-bongdatructiep.lol##div.team-live
+xoilac-bongdatructiep.lol##div.teambox__odds
+xoilac-bongdatructiep.lol##div.match-detail__offer
+xoilac-bongdatructiep.lol##div.as-hide-popup-chat
+xoilac-bongdatructiep.lol##div.mobile-odds-container
+xoilac-bongdatructiep.lol##footer
 
 ! === END xoilacz.ca | xoilacz.co ===
 
