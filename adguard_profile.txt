@@ -299,6 +299,24 @@ xoilac-xembongda.cc##div.mobile-odds-container
 xoilac-xembongda.cc##div.row.as-hide-popup-chat
 xoilac-xembongda.cc##footer
 
+! --- xoilac-xembongda.com (thêm tự động 2026-12-26) ---
+
+xoilac-xembongda.com##div.top-bar
+xoilac-xembongda.com##div.menu-top-nc
+xoilac-xembongda.com##section.highlights_box
+xoilac-xembongda.com##section.xltv-news_box
+xoilac-xembongda.com##section.section__desc.as-hide-popup-chat
+xoilac-xembongda.com##a.odds-comp-logo
+xoilac-xembongda.com##a[href*="15.235.211.177"]
+xoilac-xembongda.com##div.menu-top-nha-cai
+xoilac-xembongda.com##a.btn-8xbet
+xoilac-xembongda.com##div.team-live
+xoilac-xembongda.com##div.teambox__odds-container
+xoilac-xembongda.com##div.marquee-container
+xoilac-xembongda.com##div.mobile-odds-container
+xoilac-xembongda.com##div.row.as-hide-popup-chat
+xoilac-xembongda.com##footer
+
 ! === END xoilac86 ===
 ! === START xoilacz.ca | xoilacz.co ===
 xoilaczdb.tv##div.row-front-page
