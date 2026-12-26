@@ -100,21 +100,6 @@ xoilacxdh.*##div.marquee-container
 xoilacxdh.*##div.mobile-odds-container
 xoilacxdh.*##div.row.as-hide-popup-chat
 xoilacxdh.*##footer
-xoilac-xembongda.top##div.top-bar
-xoilac-xembongda.top##div.menu-top-nc
-xoilac-xembongda.top##section.highlights_box
-xoilac-xembongda.top##section.xltv-news_box
-xoilac-xembongda.top##section.section__desc.as-hide-popup-chat
-xoilac-xembongda.top##a.odds-comp-logo
-xoilac-xembongda.top##a[href*="15.235.211.177"]
-xoilac-xembongda.top##div.menu-top-nha-cai
-xoilac-xembongda.top##a.btn-8xbet
-xoilac-xembongda.top##div.team-live
-xoilac-xembongda.top##div.teambox__odds-container
-xoilac-xembongda.top##div.marquee-container
-xoilac-xembongda.top##div.mobile-odds-container
-xoilac-xembongda.top##div.row.as-hide-popup-chat
-xoilac-xembongda.top##footer
 lgworld.com##div.top-bar
 lgworld.com##div.menu-top-nc
 lgworld.com##section.highlights_box
@@ -191,59 +176,11 @@ xoilac86xt.cc##div.mobile-odds-container
 xoilac86xt.cc##div.row.as-hide-popup-chat
 xoilac86xt.cc##footer
 
-! --- xoilacsn.cc (thêm tự động 2026-02-27) ---
 
-xoilacsn.cc##div.top-bar
-xoilacsn.cc##div.menu-top-nc
-xoilacsn.cc##section.highlights_box
-xoilacsn.cc##section.xltv-news_box
-xoilacsn.cc##section.section__desc.as-hide-popup-chat
-xoilacsn.cc##a.odds-comp-logo
-xoilacsn.cc##a[href*="15.235.211.177"]
-xoilacsn.cc##div.menu-top-nha-cai
-xoilacsn.cc##a.btn-8xbet
-xoilacsn.cc##div.team-live
-xoilacsn.cc##div.teambox__odds-container
-xoilacsn.cc##div.marquee-container
-xoilacsn.cc##div.mobile-odds-container
-xoilacsn.cc##div.row.as-hide-popup-chat
-xoilacsn.cc##footer
 
-! --- xoilac-xembongda.lol (thêm tự động 2026-12-19) ---
 
-xoilac-xembongda.lol##div.top-bar
-xoilac-xembongda.lol##div.menu-top-nc
-xoilac-xembongda.lol##section.highlights_box
-xoilac-xembongda.lol##section.xltv-news_box
-xoilac-xembongda.lol##section.section__desc.as-hide-popup-chat
-xoilac-xembongda.lol##a.odds-comp-logo
-xoilac-xembongda.lol##a[href*="15.235.211.177"]
-xoilac-xembongda.lol##div.menu-top-nha-cai
-xoilac-xembongda.lol##a.btn-8xbet
-xoilac-xembongda.lol##div.team-live
-xoilac-xembongda.lol##div.teambox__odds-container
-xoilac-xembongda.lol##div.marquee-container
-xoilac-xembongda.lol##div.mobile-odds-container
-xoilac-xembongda.lol##div.row.as-hide-popup-chat
-xoilac-xembongda.lol##footer
 
-! --- xoilac-xembongda.io (thêm tự động 2026-12-21) ---
 
-xoilac-xembongda.io##div.top-bar
-xoilac-xembongda.io##div.menu-top-nc
-xoilac-xembongda.io##section.highlights_box
-xoilac-xembongda.io##section.xltv-news_box
-xoilac-xembongda.io##section.section__desc.as-hide-popup-chat
-xoilac-xembongda.io##a.odds-comp-logo
-xoilac-xembongda.io##a[href*="15.235.211.177"]
-xoilac-xembongda.io##div.menu-top-nha-cai
-xoilac-xembongda.io##a.btn-8xbet
-xoilac-xembongda.io##div.team-live
-xoilac-xembongda.io##div.teambox__odds-container
-xoilac-xembongda.io##div.marquee-container
-xoilac-xembongda.io##div.mobile-odds-container
-xoilac-xembongda.io##div.row.as-hide-popup-chat
-xoilac-xembongda.io##footer
 
 ! --- xoilac86xx.co (thêm tự động 2026-12-21) ---
 
@@ -263,23 +200,7 @@ xoilac86xx.co##div.mobile-odds-container
 xoilac86xx.co##div.row.as-hide-popup-chat
 xoilac86xx.co##footer
 
-! --- xoilac-xembongda.vip (thêm tự động 2026-12-24) ---
 
-xoilac-xembongda.vip##div.top-bar
-xoilac-xembongda.vip##div.menu-top-nc
-xoilac-xembongda.vip##section.highlights_box
-xoilac-xembongda.vip##section.xltv-news_box
-xoilac-xembongda.vip##section.section__desc.as-hide-popup-chat
-xoilac-xembongda.vip##a.odds-comp-logo
-xoilac-xembongda.vip##a[href*="15.235.211.177"]
-xoilac-xembongda.vip##div.menu-top-nha-cai
-xoilac-xembongda.vip##a.btn-8xbet
-xoilac-xembongda.vip##div.team-live
-xoilac-xembongda.vip##div.teambox__odds-container
-xoilac-xembongda.vip##div.marquee-container
-xoilac-xembongda.vip##div.mobile-odds-container
-xoilac-xembongda.vip##div.row.as-hide-popup-chat
-xoilac-xembongda.vip##footer
 
 ! --- xoilac-xembongda.cc (thêm tự động 2026-12-25) ---
 
@@ -391,24 +312,6 @@ waterandhealth.org##div.match-detail__offer
 waterandhealth.org##div.as-hide-popup-chat
 waterandhealth.org##div.mobile-odds-container
 waterandhealth.org##footer
-xoilaczmz.co##div.row-front-page
-xoilaczmz.co##section.highlights_box
-xoilaczmz.co##section.xltv-news_box
-xoilaczmz.co##section.box_content_home
-xoilaczmz.co##a.btn-company
-xoilaczmz.co##a.xlz-btn-8xbet.xlz-ads-item
-xoilaczmz.co##div.topnav-btn
-xoilaczmz.co##div.title_box
-xoilaczmz.co##a.odds-comp-logo
-xoilaczmz.co##a[href*="15.235.211.177"]
-xoilaczmz.co##div.menu-top-nha-cai
-xoilaczmz.co##a.btn-8xbet
-xoilaczmz.co##div.team-live
-xoilaczmz.co##div.teambox__odds
-xoilaczmz.co##div.match-detail__offer
-xoilaczmz.co##div.as-hide-popup-chat
-xoilaczmz.co##div.mobile-odds-container
-xoilaczmz.co##footer
 xoilaczdd.tv##div.row-front-page
 xoilaczdd.tv##section.highlights_box
 xoilaczdd.tv##section.xltv-news_box
@@ -449,47 +352,9 @@ xoilaczxo.cc##div.as-hide-popup-chat
 xoilaczxo.cc##div.mobile-odds-container
 xoilaczxo.cc##footer
 
-! --- xoilac-tructiepbongda.vip (thêm tự động 2026-12-19) ---
 
-xoilac-tructiepbongda.vip##div.row-front-page
-xoilac-tructiepbongda.vip##section.highlights_box
-xoilac-tructiepbongda.vip##section.xltv-news_box
-xoilac-tructiepbongda.vip##section.box_content_home
-xoilac-tructiepbongda.vip##a.btn-company
-xoilac-tructiepbongda.vip##a.xlz-btn-8xbet.xlz-ads-item
-xoilac-tructiepbongda.vip##div.topnav-btn
-xoilac-tructiepbongda.vip##div.title_box
-xoilac-tructiepbongda.vip##a.odds-comp-logo
-xoilac-tructiepbongda.vip##a[href*="15.235.211.177"]
-xoilac-tructiepbongda.vip##div.menu-top-nha-cai
-xoilac-tructiepbongda.vip##a.btn-8xbet
-xoilac-tructiepbongda.vip##div.team-live
-xoilac-tructiepbongda.vip##div.teambox__odds
-xoilac-tructiepbongda.vip##div.match-detail__offer
-xoilac-tructiepbongda.vip##div.as-hide-popup-chat
-xoilac-tructiepbongda.vip##div.mobile-odds-container
-xoilac-tructiepbongda.vip##footer
 
-! --- xoilac-tructiepbongda.cc (thêm tự động 2026-12-20) ---
 
-xoilac-tructiepbongda.cc##div.row-front-page
-xoilac-tructiepbongda.cc##section.highlights_box
-xoilac-tructiepbongda.cc##section.xltv-news_box
-xoilac-tructiepbongda.cc##section.box_content_home
-xoilac-tructiepbongda.cc##a.btn-company
-xoilac-tructiepbongda.cc##a.xlz-btn-8xbet.xlz-ads-item
-xoilac-tructiepbongda.cc##div.topnav-btn
-xoilac-tructiepbongda.cc##div.title_box
-xoilac-tructiepbongda.cc##a.odds-comp-logo
-xoilac-tructiepbongda.cc##a[href*="15.235.211.177"]
-xoilac-tructiepbongda.cc##div.menu-top-nha-cai
-xoilac-tructiepbongda.cc##a.btn-8xbet
-xoilac-tructiepbongda.cc##div.team-live
-xoilac-tructiepbongda.cc##div.teambox__odds
-xoilac-tructiepbongda.cc##div.match-detail__offer
-xoilac-tructiepbongda.cc##div.as-hide-popup-chat
-xoilac-tructiepbongda.cc##div.mobile-odds-container
-xoilac-tructiepbongda.cc##footer
 
 ! --- xoilac-tructiepbongda.art (thêm tự động 2026-12-21) ---
 
@@ -533,47 +398,9 @@ xoilac-bongdatructiep.io##div.as-hide-popup-chat
 xoilac-bongdatructiep.io##div.mobile-odds-container
 xoilac-bongdatructiep.io##footer
 
-! --- xoilaczde.tv (thêm tự động 2026-12-24) ---
 
-xoilaczde.tv##div.row-front-page
-xoilaczde.tv##section.highlights_box
-xoilaczde.tv##section.xltv-news_box
-xoilaczde.tv##section.box_content_home
-xoilaczde.tv##a.btn-company
-xoilaczde.tv##a.xlz-btn-8xbet.xlz-ads-item
-xoilaczde.tv##div.topnav-btn
-xoilaczde.tv##div.title_box
-xoilaczde.tv##a.odds-comp-logo
-xoilaczde.tv##a[href*="15.235.211.177"]
-xoilaczde.tv##div.menu-top-nha-cai
-xoilaczde.tv##a.btn-8xbet
-xoilaczde.tv##div.team-live
-xoilaczde.tv##div.teambox__odds
-xoilaczde.tv##div.match-detail__offer
-xoilaczde.tv##div.as-hide-popup-chat
-xoilaczde.tv##div.mobile-odds-container
-xoilaczde.tv##footer
 
-! --- xoilac-tructiepbongda.top (thêm tự động 2026-12-25) ---
 
-xoilac-tructiepbongda.top##div.row-front-page
-xoilac-tructiepbongda.top##section.highlights_box
-xoilac-tructiepbongda.top##section.xltv-news_box
-xoilac-tructiepbongda.top##section.box_content_home
-xoilac-tructiepbongda.top##a.btn-company
-xoilac-tructiepbongda.top##a.xlz-btn-8xbet.xlz-ads-item
-xoilac-tructiepbongda.top##div.topnav-btn
-xoilac-tructiepbongda.top##div.title_box
-xoilac-tructiepbongda.top##a.odds-comp-logo
-xoilac-tructiepbongda.top##a[href*="15.235.211.177"]
-xoilac-tructiepbongda.top##div.menu-top-nha-cai
-xoilac-tructiepbongda.top##a.btn-8xbet
-xoilac-tructiepbongda.top##div.team-live
-xoilac-tructiepbongda.top##div.teambox__odds
-xoilac-tructiepbongda.top##div.match-detail__offer
-xoilac-tructiepbongda.top##div.as-hide-popup-chat
-xoilac-tructiepbongda.top##div.mobile-odds-container
-xoilac-tructiepbongda.top##footer
 
 ! --- xoilac-bongdatructiep.lol (thêm tự động 2026-12-26) ---
 
