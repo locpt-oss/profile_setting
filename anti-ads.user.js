@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Anti-Ads Pack
 // @namespace    local
-// @version      1.7
+// @version      1.8
 // @description  Chặn popunder + popup + catfish + banner quảng cáo trên các trang phim (chophim, mamphim, onflix, cobephim, bapphim). Gộp chung từ chophim-anti-popunder + mamphim-bapphim-anti-ads.
 // @match        https://chophim.skin/*
 // @match        https://*.chophim.skin/*
@@ -13,6 +13,8 @@
 // @match        https://*.cobephim.homes/*
 // @match        https://cobephim.help/*
 // @match        https://*.cobephim.help/*
+// @match        https://xem20.net/*
+// @match        https://*.xem20.net/*
 // @match        https://bapphim.com/*
 // @match        https://*.bapphim.com/*
 // @updateURL    https://raw.githubusercontent.com/locpt-oss/profile_setting/main/anti-ads.user.js
@@ -165,6 +167,16 @@
       prefixes: [],
       seedTypes: [],
     },
+    'xem20.net': {
+      keys: [],
+      prefixes: [],
+      seedTypes: [],
+      // Script popunder domain từ ngẫu nhiên (bắt 27/12/2026) — lớp 3 chặn hành vi popup
+      adHosts: ['renamereptiliantrance.com', 'onmgaqjtedci.in'],
+      // Anti-adblock gate 'vui lòng tắt adguard/ublock': 3 phép dò (bait adsbox/pub_300x250,
+      // probe script /duong dan ad local, probe domain ad network). Che dialog + force close.
+      gateSelector: '#cd-access-gate',
+    },
   };
 
   // Find config cho hostname hiện tại (bỏ www., cho phép subdomain)
@@ -177,6 +189,26 @@
   const cfg = siteKey ? SITES[siteKey] : null;
 
   if (!cfg) return; // site chưa cấu hình -> không làm gì
+
+  // ---------- Gate anti-adblock (nếu cấu hình): ẩn + force close ----------
+  if (cfg.gateSelector) {
+    const killGate = () => {
+      document.querySelectorAll(cfg.gateSelector).forEach(el => {
+        if (el.open) { try { el.close(); } catch (e) { /* ignore */ } }
+        el.remove();
+      });
+    };
+    try {
+      const css = document.createElement('style');
+      css.textContent = cfg.gateSelector + '{display:none!important}';
+      (document.head || document.documentElement).appendChild(css);
+    } catch (e) { /* ignore */ }
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', killGate);
+    } else { killGate(); }
+    new MutationObserver(killGate).observe(document.documentElement,
+      { childList: true, subtree: true, attributes: true, attributeFilter: ['open'] });
+  }
 
   // ---------- Poison key/cookie ----------
   function poison() {
