@@ -186,6 +186,16 @@ def check_site(site: dict, test_host: str | None) -> bool:
     primary = site["primary"]
     print(f"[{name}] Kiểm tra {primary}...")
     if is_alive(f"https://{primary}/"):
+        # Primary vẫn sống NHƯNG có thể đang redirect sang domain mới
+        # chưa được kê khai (bài học cobephim.homes -> cobephim.help)
+        try:
+            final = follow(f"https://{primary}/")
+            fh = (urllib.parse.urlparse(final).hostname or "").replace("www.", "")
+        except Exception:
+            fh = None
+        if fh and fh != primary.replace("www.", ""):
+            print(f"[{name}] {primary} sống nhưng đang redirect sang {fh} -> kiểm tra @match...")
+            return add_match(fh)
         print(f"[{name}] {primary} vẫn sống -> không đổi gì.")
         return False
 

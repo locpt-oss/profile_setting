@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Anti-Ads Pack
 // @namespace    local
-// @version      1.6
+// @version      1.7
 // @description  Chặn popunder + popup + catfish + banner quảng cáo trên các trang phim (chophim, mamphim, onflix, cobephim, bapphim). Gộp chung từ chophim-anti-popunder + mamphim-bapphim-anti-ads.
 // @match        https://chophim.skin/*
 // @match        https://*.chophim.skin/*
@@ -11,6 +11,8 @@
 // @match        https://*.onflix.lat/*
 // @match        https://cobephim.homes/*
 // @match        https://*.cobephim.homes/*
+// @match        https://cobephim.help/*
+// @match        https://*.cobephim.help/*
 // @match        https://bapphim.com/*
 // @match        https://*.bapphim.com/*
 // @updateURL    https://raw.githubusercontent.com/locpt-oss/profile_setting/main/anti-ads.user.js
@@ -145,6 +147,13 @@
       adImgHosts: ['upanhlaylink.com'],
     },
     'cobephim.homes': {
+      keys: [],
+      prefixes: [],
+      seedTypes: [],
+      cookies: [['popunderShown']],
+    },
+    // cobephim.help = domain mới của CoBePhim (cobephim.homes redirect sang, 27/12/2026)
+    'cobephim.help': {
       keys: [],
       prefixes: [],
       seedTypes: [],
