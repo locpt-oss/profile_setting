@@ -274,6 +274,24 @@ xoilactv-xembongda.cc##div.mobile-odds-container
 xoilactv-xembongda.cc##div.row.as-hide-popup-chat
 xoilactv-xembongda.cc##footer
 
+! --- xoilactv-xembongda.top (thêm tự động 2026-12-29) ---
+
+xoilactv-xembongda.top##div.top-bar
+xoilactv-xembongda.top##div.menu-top-nc
+xoilactv-xembongda.top##section.highlights_box
+xoilactv-xembongda.top##section.xltv-news_box
+xoilactv-xembongda.top##section.section__desc.as-hide-popup-chat
+xoilactv-xembongda.top##a.odds-comp-logo
+xoilactv-xembongda.top##a[href*="15.235.211.177"]
+xoilactv-xembongda.top##div.menu-top-nha-cai
+xoilactv-xembongda.top##a.btn-8xbet
+xoilactv-xembongda.top##div.team-live
+xoilactv-xembongda.top##div.teambox__odds-container
+xoilactv-xembongda.top##div.marquee-container
+xoilactv-xembongda.top##div.mobile-odds-container
+xoilactv-xembongda.top##div.row.as-hide-popup-chat
+xoilactv-xembongda.top##footer
+
 ! === END xoilac86 ===
 ! === START xoilacz.ca | xoilacz.co ===
 xoilaczdb.tv##div.row-front-page
@@ -461,6 +479,27 @@ xoilac-bongdatructiep.cc##div.match-detail__offer
 xoilac-bongdatructiep.cc##div.as-hide-popup-chat
 xoilac-bongdatructiep.cc##div.mobile-odds-container
 xoilac-bongdatructiep.cc##footer
+
+! --- xoilactv-linkbongda.vip (thêm tự động 2026-12-29) ---
+
+xoilactv-linkbongda.vip##div.row-front-page
+xoilactv-linkbongda.vip##section.highlights_box
+xoilactv-linkbongda.vip##section.xltv-news_box
+xoilactv-linkbongda.vip##section.box_content_home
+xoilactv-linkbongda.vip##a.btn-company
+xoilactv-linkbongda.vip##a.xlz-btn-8xbet.xlz-ads-item
+xoilactv-linkbongda.vip##div.topnav-btn
+xoilactv-linkbongda.vip##div.title_box
+xoilactv-linkbongda.vip##a.odds-comp-logo
+xoilactv-linkbongda.vip##a[href*="15.235.211.177"]
+xoilactv-linkbongda.vip##div.menu-top-nha-cai
+xoilactv-linkbongda.vip##a.btn-8xbet
+xoilactv-linkbongda.vip##div.team-live
+xoilactv-linkbongda.vip##div.teambox__odds
+xoilactv-linkbongda.vip##div.match-detail__offer
+xoilactv-linkbongda.vip##div.as-hide-popup-chat
+xoilactv-linkbongda.vip##div.mobile-odds-container
+xoilactv-linkbongda.vip##footer
 
 ! === END xoilacz.ca | xoilacz.co ===
 
