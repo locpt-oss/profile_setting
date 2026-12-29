@@ -274,23 +274,23 @@ xoilactv-xembongda.cc##div.mobile-odds-container
 xoilactv-xembongda.cc##div.row.as-hide-popup-chat
 xoilactv-xembongda.cc##footer
 
-! --- xoilactv-xembongda.top (thêm tự động 2026-12-29) ---
+! --- xoilactv-xembongda.io (thêm tự động 2026-12-29) ---
 
-xoilactv-xembongda.top##div.top-bar
-xoilactv-xembongda.top##div.menu-top-nc
-xoilactv-xembongda.top##section.highlights_box
-xoilactv-xembongda.top##section.xltv-news_box
-xoilactv-xembongda.top##section.section__desc.as-hide-popup-chat
-xoilactv-xembongda.top##a.odds-comp-logo
-xoilactv-xembongda.top##a[href*="15.235.211.177"]
-xoilactv-xembongda.top##div.menu-top-nha-cai
-xoilactv-xembongda.top##a.btn-8xbet
-xoilactv-xembongda.top##div.team-live
-xoilactv-xembongda.top##div.teambox__odds-container
-xoilactv-xembongda.top##div.marquee-container
-xoilactv-xembongda.top##div.mobile-odds-container
-xoilactv-xembongda.top##div.row.as-hide-popup-chat
-xoilactv-xembongda.top##footer
+xoilactv-xembongda.io##div.top-bar
+xoilactv-xembongda.io##div.menu-top-nc
+xoilactv-xembongda.io##section.highlights_box
+xoilactv-xembongda.io##section.xltv-news_box
+xoilactv-xembongda.io##section.section__desc.as-hide-popup-chat
+xoilactv-xembongda.io##a.odds-comp-logo
+xoilactv-xembongda.io##a[href*="15.235.211.177"]
+xoilactv-xembongda.io##div.menu-top-nha-cai
+xoilactv-xembongda.io##a.btn-8xbet
+xoilactv-xembongda.io##div.team-live
+xoilactv-xembongda.io##div.teambox__odds-container
+xoilactv-xembongda.io##div.marquee-container
+xoilactv-xembongda.io##div.mobile-odds-container
+xoilactv-xembongda.io##div.row.as-hide-popup-chat
+xoilactv-xembongda.io##footer
 
 ! === END xoilac86 ===
 ! === START xoilacz.ca | xoilacz.co ===
