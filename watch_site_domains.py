@@ -208,6 +208,11 @@ def check_site(site: dict, test_host: str | None) -> bool:
         except Exception:
             fh = None
         if fh and fh != primary.replace("www.", ""):
+            # Guard: domain redirect phải tự truy cập được — tránh bắt nhầm
+            # domain cloak/chặn bot (chain urllib đi khác trình duyệt thật).
+            if not is_alive(f"https://{fh}/"):
+                print(f"[{name}] {fh} không truy cập được (có thể là cloak chặn bot) -> bỏ qua, chờ lần chạy sau.")
+                return False
             print(f"[{name}] {primary} sống nhưng đang redirect sang {fh} -> kiểm tra @match...")
             return add_match(fh)
         print(f"[{name}] {primary} vẫn sống -> không đổi gì.")

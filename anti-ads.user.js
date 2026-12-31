@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Anti-Ads Pack
 // @namespace    local
-// @version      1.12
+// @version      1.13
 // @description  Chặn popunder + popup + catfish + banner quảng cáo trên các trang phim (chophim, mamphim, onflix, cobephim, bapphim, xoilacz, xoilac86). Gộp chung từ chophim-anti-popunder + mamphim-bapphim-anti-ads.
 // @match        https://chophim.skin/*
 // @match        https://*.chophim.skin/*
@@ -27,8 +27,6 @@
 // @match        https://*.xoilac86.cc/*
 // @match        https://xoilactv-xembongda.lol/*
 // @match        https://*.xoilactv-xembongda.lol/*
-// @match        https://practicalservicedesign.com/*
-// @match        https://*.practicalservicedesign.com/*
 // @updateURL    https://raw.githubusercontent.com/locpt-oss/profile_setting/main/anti-ads.user.js
 // @downloadURL  https://raw.githubusercontent.com/locpt-oss/profile_setting/main/anti-ads.user.js
 // @run-at       document-start
