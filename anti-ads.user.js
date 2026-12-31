@@ -1,8 +1,8 @@
 // ==UserScript==
 // @name         Anti-Ads Pack
 // @namespace    local
-// @version      1.10
-// @description  Chặn popunder + popup + catfish + banner quảng cáo trên các trang phim (chophim, mamphim, onflix, cobephim, bapphim, xoilacz). Gộp chung từ chophim-anti-popunder + mamphim-bapphim-anti-ads.
+// @version      1.12
+// @description  Chặn popunder + popup + catfish + banner quảng cáo trên các trang phim (chophim, mamphim, onflix, cobephim, bapphim, xoilacz, xoilac86). Gộp chung từ chophim-anti-popunder + mamphim-bapphim-anti-ads.
 // @match        https://chophim.skin/*
 // @match        https://*.chophim.skin/*
 // @match        https://mamphim.space/*
@@ -23,6 +23,12 @@
 // @match        https://*.xoilacz.co/*
 // @match        https://xoilac-bongdatructiep.com/*
 // @match        https://*.xoilac-bongdatructiep.com/*
+// @match        https://xoilac86.cc/*
+// @match        https://*.xoilac86.cc/*
+// @match        https://xoilactv-xembongda.lol/*
+// @match        https://*.xoilactv-xembongda.lol/*
+// @match        https://practicalservicedesign.com/*
+// @match        https://*.practicalservicedesign.com/*
 // @updateURL    https://raw.githubusercontent.com/locpt-oss/profile_setting/main/anti-ads.user.js
 // @downloadURL  https://raw.githubusercontent.com/locpt-oss/profile_setting/main/anti-ads.user.js
 // @run-at       document-start
@@ -95,8 +101,9 @@
   const TAG = '[Anti-Ads Pack]';
   const FAR_FUTURE = String(Date.now() + 10 * 365 * 24 * 3600 * 1000);
 
-  // Banner cá cược họ XoilacZ — dùng chung cho xoilacz.co và domain redirect hiện hành
-  const XLZ_SITE = {
+  // Banner cá cược họ Xoilac — dùng chung cho nhiều domain cùng engine
+  // (xoilacz.co / xoilac86.cc đều 301 sang domain riêng nhưng cùng ad-loader).
+  const XLZ_FAMILY = {
     keys: [],
     prefixes: [],
     seedTypes: [],
@@ -205,8 +212,37 @@
     // cdn.lfastcdn.com vào khung [data-ad-slot]; nút "CƯỢC 8XBET" trỏ IP 15.235.211.x.
     // LƯU Ý: imgts.sportpulseapiz.com = logo giải đấu, #mophong (#simulation-wrap)
     // = mô phỏng 2D — là NỘI DUNG, không chặn.
-    'xoilacz.co': XLZ_SITE,
-    'xoilac-bongdatructiep.com': XLZ_SITE,
+    'xoilacz.co': XLZ_FAMILY,
+    'xoilac-bongdatructiep.com': XLZ_FAMILY,
+    // Xoilac86: xoilac86.cc 301 -> xoilactv-xembongda.lol (31/12/2026).
+    // Cùng engine, selector hơi khác: .ads-item, .btn-8x-1/.btn-8xbet,
+    // .menu-cuoc-8xbet, banner_ads-bdn-*.
+    'xoilac86.cc': { ...XLZ_FAMILY, hideSelectors: [
+      '[data-ad-slot]',
+      '.ads-item',
+      '.btn-8x-1',
+      '.btn-8xbet',
+      '.menu-cuoc-8xbet',
+      '.banner-left-right',
+      '.banner_ads-bdn-button',
+      '.banner_ads-bdn-cofr',
+      '.banner_ads-bdn-cofr61',
+      '#wap_bottombanner',
+      '.ads-header-mobile',
+    ] },
+    'xoilactv-xembongda.lol': { ...XLZ_FAMILY, hideSelectors: [
+      '[data-ad-slot]',
+      '.ads-item',
+      '.btn-8x-1',
+      '.btn-8xbet',
+      '.menu-cuoc-8xbet',
+      '.banner-left-right',
+      '.banner_ads-bdn-button',
+      '.banner_ads-bdn-cofr',
+      '.banner_ads-bdn-cofr61',
+      '#wap_bottombanner',
+      '.ads-header-mobile',
+    ] },
   };
 
   // Find config cho hostname hiện tại (bỏ www., cho phép subdomain)

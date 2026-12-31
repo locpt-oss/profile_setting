@@ -73,6 +73,13 @@ SITES = [
         "fallback": "https://xoilac-bongdatructiep.com",
         "method": "redirect",
     },
+    {
+        "name": "xoilac86",
+        "primary": "xoilac86.cc",
+        # Domain redirect hiện hành (31/12/2026) — nếu nó chết thì dò tiếp từ đây
+        "fallback": "https://xoilactv-xembongda.lol",
+        "method": "redirect",
+    },
 ]
 
 
