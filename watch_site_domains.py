@@ -66,6 +66,13 @@ SITES = [
         "fallback": "https://cobephim.xyz",
         "method": "redirect",
     },
+    {
+        "name": "xoilacz",
+        "primary": "xoilacz.co",
+        # Domain redirect hiện hành (31/12/2026) — nếu nó chết thì dò tiếp từ đây
+        "fallback": "https://xoilac-bongdatructiep.com",
+        "method": "redirect",
+    },
 ]
 
 

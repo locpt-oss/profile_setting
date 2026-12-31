@@ -1,8 +1,8 @@
 // ==UserScript==
 // @name         Anti-Ads Pack
 // @namespace    local
-// @version      1.9
-// @description  Chặn popunder + popup + catfish + banner quảng cáo trên các trang phim (chophim, mamphim, onflix, cobephim, bapphim). Gộp chung từ chophim-anti-popunder + mamphim-bapphim-anti-ads.
+// @version      1.10
+// @description  Chặn popunder + popup + catfish + banner quảng cáo trên các trang phim (chophim, mamphim, onflix, cobephim, bapphim, xoilacz). Gộp chung từ chophim-anti-popunder + mamphim-bapphim-anti-ads.
 // @match        https://chophim.skin/*
 // @match        https://*.chophim.skin/*
 // @match        https://mamphim.space/*
@@ -19,6 +19,10 @@
 // @match        https://*.bapphim.com/*
 // @match        https://cobephim.skin/*
 // @match        https://*.cobephim.skin/*
+// @match        https://xoilacz.co/*
+// @match        https://*.xoilacz.co/*
+// @match        https://xoilac-bongdatructiep.com/*
+// @match        https://*.xoilac-bongdatructiep.com/*
 // @updateURL    https://raw.githubusercontent.com/locpt-oss/profile_setting/main/anti-ads.user.js
 // @downloadURL  https://raw.githubusercontent.com/locpt-oss/profile_setting/main/anti-ads.user.js
 // @run-at       document-start
@@ -34,6 +38,7 @@
 //     cookies: [['tenCookie']],        // (tùy chọn) cookie throttle kiểu cobephim: set "tenCookie=true" max-age 10 năm
 //     adHosts: ['quang-cao.com'],      // (tùy chọn) domain quảng cáo: chặn click + gỡ khỏi DOM
 //     adImgHosts: ['anh-qc.com'],       // (tùy chọn) CDN ảnh quảng cáo: gỡ ảnh + khung chứa
+//     hideSelectors: ['.banner-qc'],    // (tùy chọn) selector ẩn + gỡ (banner cá cược, slot ads...)
 //     stripApis: [/\/config\/list/],   // (tùy chọn) regex URL API: hook fetch/XHR, bóc node result.ads
 //   },
 // và thêm 2 dòng @match https://ten-domain.com/* + https://*.ten-domain.com/* ở trên.
@@ -89,6 +94,22 @@
 
   const TAG = '[Anti-Ads Pack]';
   const FAR_FUTURE = String(Date.now() + 10 * 365 * 24 * 3600 * 1000);
+
+  // Banner cá cược họ XoilacZ — dùng chung cho xoilacz.co và domain redirect hiện hành
+  const XLZ_SITE = {
+    keys: [],
+    prefixes: [],
+    seedTypes: [],
+    hideSelectors: [
+      '[data-ad-slot]',       // mọi khung ad-loader (xoilacz.js) chèn vào
+      '.xlz-ads-item',        // banner cá cược chèn giữa trang
+      '.xlz-btn-8xbet',       // nút "CƯỢC 8XBET"
+      '#wap_bottombanner',    // banner đáy
+      '.ads-top-mobile',      // banner đỉnh (mobile)
+    ],
+    adHosts: ['ads.api-score.com', 'sportliveapiz.com', '15.235.211'],
+    adImgHosts: ['lfastcdn.com'],
+  };
 
   const SITES = {
     'chophim.skin': {
@@ -179,6 +200,13 @@
       // probe script /duong dan ad local, probe domain ad network). Che dialog + force close.
       gateSelector: '#cd-access-gate',
     },
+    // XoilacZ: xoilacz.co 301 -> xoilac-bongdatructiep.com (31/12/2026).
+    // Ad loader sda-data.sportliveapiz.com/xoilacz.js render gif cá cược từ
+    // cdn.lfastcdn.com vào khung [data-ad-slot]; nút "CƯỢC 8XBET" trỏ IP 15.235.211.x.
+    // LƯU Ý: imgts.sportpulseapiz.com = logo giải đấu, #mophong (#simulation-wrap)
+    // = mô phỏng 2D — là NỘI DUNG, không chặn.
+    'xoilacz.co': XLZ_SITE,
+    'xoilac-bongdatructiep.com': XLZ_SITE,
   };
 
   // Find config cho hostname hiện tại (bỏ www., cho phép subdomain)
@@ -210,6 +238,27 @@
     } else { killGate(); }
     new MutationObserver(killGate).observe(document.documentElement,
       { childList: true, subtree: true, attributes: true, attributeFilter: ['open'] });
+  }
+
+  // ---------- Ẩn phần tử quảng cáo (hideSelectors): CSS + sweep gỡ định kỳ ----------
+  if (cfg.hideSelectors && cfg.hideSelectors.length) {
+    try {
+      const css = document.createElement('style');
+      css.textContent = cfg.hideSelectors.map(sel => sel + '{display:none!important}').join('\n');
+      (document.head || document.documentElement).appendChild(css);
+    } catch (e) { /* ignore */ }
+    const hideSweep = () => {
+      try {
+        cfg.hideSelectors.forEach(sel => {
+          document.querySelectorAll(sel).forEach(el => el.remove());
+        });
+      } catch (e) { /* ignore */ }
+    };
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', () => { hideSweep(); setInterval(hideSweep, 2000); });
+    } else {
+      hideSweep(); setInterval(hideSweep, 2000);
+    }
   }
 
   // ---------- Poison key/cookie ----------
