@@ -85,21 +85,6 @@ xoilac.domainkqt.cc##div.odds-button2:style(display: none !important; visibility
 xoilac.domainkqt.cc##div.banner-bottom-11:style(display: none !important; visibility: hidden !important; pointer-events: none !important;)
 
 ! === START xoilac86 ===
-xoilacxdh.*##div.top-bar
-xoilacxdh.*##div.menu-top-nc
-xoilacxdh.*##section.highlights_box
-xoilacxdh.*##section.xltv-news_box
-xoilacxdh.*##section.section__desc.as-hide-popup-chat
-xoilacxdh.*##a.odds-comp-logo
-xoilacxdh.*##a[href*="15.235.211.177"]
-xoilacxdh.*##div.menu-top-nha-cai
-xoilacxdh.*##a.btn-8xbet
-xoilacxdh.*##div.team-live
-xoilacxdh.*##div.teambox__odds-container
-xoilacxdh.*##div.marquee-container
-xoilacxdh.*##div.mobile-odds-container
-xoilacxdh.*##div.row.as-hide-popup-chat
-xoilacxdh.*##footer
 lgworld.com##div.top-bar
 lgworld.com##div.menu-top-nc
 lgworld.com##section.highlights_box
@@ -176,12 +161,6 @@ xoilac86xt.cc##div.mobile-odds-container
 xoilac86xt.cc##div.row.as-hide-popup-chat
 xoilac86xt.cc##footer
 
-
-
-
-
-
-
 ! --- xoilac86xx.co (thêm tự động 2026-12-21) ---
 
 xoilac86xx.co##div.top-bar
@@ -199,8 +178,6 @@ xoilac86xx.co##div.marquee-container
 xoilac86xx.co##div.mobile-odds-container
 xoilac86xx.co##div.row.as-hide-popup-chat
 xoilac86xx.co##footer
-
-
 
 ! --- xoilac-xembongda.cc (thêm tự động 2026-12-25) ---
 
@@ -424,10 +401,6 @@ xoilaczxo.cc##div.as-hide-popup-chat
 xoilaczxo.cc##div.mobile-odds-container
 xoilaczxo.cc##footer
 
-
-
-
-
 ! --- xoilac-tructiepbongda.art (thêm tự động 2026-12-21) ---
 
 xoilac-tructiepbongda.art##div.row-front-page
@@ -469,10 +442,6 @@ xoilac-bongdatructiep.io##div.match-detail__offer
 xoilac-bongdatructiep.io##div.as-hide-popup-chat
 xoilac-bongdatructiep.io##div.mobile-odds-container
 xoilac-bongdatructiep.io##footer
-
-
-
-
 
 ! --- xoilac-bongdatructiep.lol (thêm tự động 2026-12-26) ---
 
@@ -594,23 +563,6 @@ javhd.*##div.movie-ads
 javhd.*##div.entry-footer-ads
 javhd.*##div.movie-ads-underplay
 javhd.*##footer
-
-yeusex.*##div.banner-preload
-yeusex.*###ads
-yeusex.*##footer
-
-xemsexngon.*##div.banner-preload
-xemsexngon.*###ads
-xemsexngon.*##footer
-phimxngon.*##div.banner-preload
-phimxngon.*###ads
-phimxngon.*##footer
-sexnhe.*##div.banner-preload
-sexnhe.*###ads
-sexnhe.*##footer
-
-sexvl.*##section.editorial-intro
-sexvl.*##footer
 
 nangcuc.*###overlay
 nangcuc.*###mp-mb-preload
